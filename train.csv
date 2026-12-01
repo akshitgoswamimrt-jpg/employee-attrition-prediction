@@ -1,0 +1,1177 @@
+Employee_ID,age,department,education_level,job_level,monthly_income,distance_from_home,overtime,job_satisfaction,work_life_balance,training_times_last_year,marital_status,years_at_company,years_since_last_promotion,num_companies_worked,attrition
+1676,47,Sales,4,4,15972,2,No,2,3,2,Divorced,3,1,6,No
+169,22,Research & Development,1,1,2523,2,No,4,3,2,Married,2,2,0,No
+1124,46,Sales,1,4,17465,3,No,3,3,3,Married,12,4,3,No
+645,25,Sales,1,1,2096,13,No,3,3,1,Married,7,0,1,No
+663,43,Research & Development,5,2,5679,9,Yes,3,3,3,Divorced,8,4,3,No
+440,28,Research & Development,4,1,3464,2,Yes,4,2,4,Married,3,2,5,Yes
+353,51,Research & Development,3,1,2723,1,No,4,2,0,Married,1,0,1,No
+1126,43,Research & Development,3,3,10820,27,No,1,3,1,Married,8,0,8,No
+1598,40,Sales,2,2,4639,14,No,1,3,2,Married,5,1,1,No
+1403,27,Sales,3,2,5769,10,Yes,4,3,3,Married,6,4,1,No
+27,36,Sales,4,1,3407,9,No,1,3,4,Single,5,0,7,Yes
+1264,29,Research & Development,3,4,16124,1,No,4,2,2,Divorced,7,1,3,No
+452,45,Research & Development,4,2,3697,8,No,4,3,3,Married,10,9,9,No
+1533,23,Research & Development,1,2,2272,20,No,3,3,2,Single,4,1,0,No
+1184,34,Research & Development,3,2,5343,1,No,1,3,3,Single,13,4,0,No
+243,19,Research & Development,3,1,1102,2,No,4,2,3,Single,1,1,1,Yes
+1295,44,Research & Development,3,3,7978,15,No,4,3,2,Married,10,0,1,Yes
+1934,47,Research & Development,4,2,5467,14,No,2,4,4,Married,8,1,8,No
+416,31,Sales,3,2,6929,7,No,4,2,3,Married,8,7,4,No
+124,46,Research & Development,3,3,10673,1,Yes,1,2,5,Married,10,9,2,No
+1238,33,Research & Development,3,1,2781,9,No,4,3,5,Married,14,4,0,No
+230,38,Sales,4,2,8686,1,No,4,4,2,Single,8,0,4,No
+304,36,Research & Development,2,2,5914,5,No,2,4,3,Single,13,3,8,No
+1314,46,Human Resources,2,1,3423,1,No,1,4,3,Single,7,5,6,No
+1814,41,Research & Development,3,2,6870,5,No,2,1,3,Single,3,1,3,No
+1226,20,Sales,3,1,2678,21,No,4,3,2,Single,2,2,1,No
+1749,31,Sales,3,2,8346,5,No,3,3,3,Married,5,0,1,No
+1948,31,Research & Development,2,1,3065,3,Yes,1,4,3,Divorced,4,2,1,No
+1204,46,Sales,3,4,17048,2,No,1,3,2,Married,26,15,8,No
+386,53,Research & Development,4,4,17584,3,Yes,3,2,5,Married,5,1,3,No
+1551,24,Research & Development,2,1,2296,21,No,1,3,3,Divorced,1,0,0,No
+813,52,Research & Development,4,2,3149,11,No,3,3,3,Married,5,1,8,No
+238,36,Research & Development,2,1,2088,3,No,2,2,3,Single,8,7,4,No
+2053,29,Research & Development,2,2,4025,13,Yes,2,3,2,Married,4,0,4,No
+536,28,Research & Development,2,2,4558,17,No,1,3,2,Divorced,10,1,1,No
+2031,42,Research & Development,3,5,18880,2,No,3,2,2,Married,22,4,5,No
+2021,21,Sales,1,1,2380,5,Yes,1,3,6,Single,2,1,1,No
+433,52,Research & Development,4,2,4941,8,No,2,2,3,Married,8,7,2,Yes
+675,22,Research & Development,1,1,2773,6,No,3,3,3,Married,2,2,0,No
+1115,34,Research & Development,4,1,2979,3,No,4,3,2,Married,0,0,3,No
+1436,36,Sales,4,2,5647,16,No,1,2,3,Married,3,0,4,No
+582,33,Research & Development,1,3,13610,15,Yes,3,4,2,Married,7,7,7,Yes
+872,22,Research & Development,2,2,4775,1,No,4,1,2,Married,2,2,6,No
+1191,56,Research & Development,4,5,19943,4,No,1,3,2,Divorced,5,4,4,No
+1260,29,Research & Development,3,2,6623,7,Yes,4,3,2,Divorced,6,1,1,No
+1585,36,Sales,4,2,6815,1,No,3,3,5,Single,1,0,6,No
+1951,34,Sales,4,3,8628,13,No,3,2,2,Divorced,8,1,1,No
+138,34,Research & Development,4,2,4809,6,No,3,3,3,Single,16,2,1,No
+80,50,Research & Development,2,5,18740,7,Yes,3,2,2,Divorced,27,13,5,No
+1573,38,Research & Development,3,2,4855,2,No,2,3,2,Married,5,1,4,Yes
+1562,30,Sales,3,2,9714,1,No,1,3,4,Married,10,6,1,Yes
+1267,44,Sales,3,5,18213,5,No,2,3,5,Married,22,3,7,No
+1644,48,Research & Development,5,4,15202,4,No,4,3,3,Married,2,2,2,No
+214,58,Research & Development,3,1,3346,9,Yes,2,2,3,Married,1,0,4,No
+469,29,Sales,3,2,4649,2,No,3,2,3,Married,4,0,1,No
+621,34,Sales,4,2,5337,21,No,4,3,3,Single,10,5,1,No
+1094,27,Research & Development,5,1,4621,8,No,3,3,4,Married,3,1,1,No
+936,42,Sales,2,2,6244,14,No,3,3,6,Single,5,0,7,No
+1392,41,Research & Development,3,2,5467,22,Yes,4,2,4,Divorced,6,3,3,No
+152,37,Sales,3,3,7428,3,No,4,3,3,Single,5,1,2,No
+1106,25,Research & Development,1,1,3691,4,Yes,4,4,3,Married,7,5,1,Yes
+1220,33,Sales,3,2,4539,25,No,3,2,3,Married,10,0,1,No
+125,32,Sales,4,2,5010,6,No,3,3,0,Single,11,5,1,No
+51,36,Research & Development,4,1,3419,5,Yes,1,4,3,Married,1,0,9,No
+394,26,Research & Development,4,1,2373,16,Yes,2,3,2,Divorced,3,0,2,Yes
+1628,40,Research & Development,3,3,10435,15,No,3,3,2,Married,18,14,1,No
+1043,39,Research & Development,3,3,10880,22,Yes,1,3,2,Single,21,2,1,No
+1116,48,Research & Development,4,4,16885,1,No,4,2,3,Single,5,2,2,No
+882,32,Research & Development,3,1,2314,1,No,4,3,2,Divorced,3,0,0,No
+1402,43,Research & Development,3,2,4081,6,Yes,3,1,3,Single,20,1,1,No
+1127,39,Research & Development,3,4,12169,2,No,4,3,4,Divorced,18,11,7,Yes
+137,20,Research & Development,3,1,2926,6,Yes,4,3,5,Single,1,1,1,Yes
+42,39,Sales,3,2,2086,5,No,4,4,6,Married,1,0,3,Yes
+1265,34,Research & Development,3,1,2585,20,No,3,2,5,Married,1,0,0,No
+803,38,Research & Development,4,2,5980,2,Yes,1,3,2,Single,15,4,6,No
+846,28,Sales,4,2,4779,2,Yes,2,3,2,Married,8,7,1,No
+1960,28,Research & Development,3,1,2367,17,No,4,2,2,Divorced,4,0,5,Yes
+1117,45,Sales,4,2,5593,9,No,3,3,2,Married,15,4,1,No
+956,26,Sales,3,2,4294,1,No,1,3,2,Single,7,0,1,No
+1294,36,Research & Development,4,2,5410,2,Yes,2,3,2,Single,16,5,9,No
+712,48,Sales,1,2,8120,2,No,2,3,3,Married,2,2,3,No
+526,43,Research & Development,4,2,4522,8,Yes,3,3,3,Divorced,5,0,4,No
+1912,31,Sales,2,2,6583,10,Yes,4,3,2,Divorced,5,1,2,No
+1932,34,Research & Development,4,2,5747,22,Yes,4,3,3,Married,15,6,1,No
+1438,47,Research & Development,3,1,3420,1,No,4,2,2,Married,6,1,7,No
+1377,34,Research & Development,3,2,5429,29,No,3,3,1,Married,8,7,4,No
+49,35,Sales,3,1,2014,2,No,4,3,3,Married,2,2,1,No
+273,38,Research & Development,3,2,6261,29,No,4,1,3,Married,7,1,3,No
+1270,23,Research & Development,2,1,1223,1,No,3,3,2,Married,1,0,1,No
+392,44,Research & Development,3,1,3161,24,Yes,3,1,0,Divorced,1,0,3,Yes
+2054,29,Research & Development,4,1,3785,28,No,1,1,3,Single,5,0,1,No
+1535,34,Sales,3,3,7083,1,Yes,3,3,3,Married,10,8,1,No
+419,36,Research & Development,4,2,5674,24,No,2,3,3,Married,9,0,7,No
+1278,55,Research & Development,1,4,13577,8,Yes,2,3,3,Divorced,33,15,1,No
+843,43,Research & Development,2,4,17159,14,No,1,3,3,Married,4,1,6,No
+1235,32,Research & Development,2,2,4998,2,Yes,3,3,2,Single,8,0,4,No
+1853,32,Sales,4,2,4648,10,No,4,4,2,Single,0,0,8,No
+781,25,Sales,1,2,6180,26,No,4,2,5,Single,6,1,1,No
+1543,37,Research & Development,3,2,4285,13,No,4,3,2,Married,10,3,1,No
+783,45,Sales,2,2,6632,2,No,3,3,3,Single,8,3,0,No
+939,33,Research & Development,4,1,2799,1,Yes,1,3,1,Single,3,0,3,No
+1916,31,Research & Development,3,1,3978,4,No,3,2,0,Divorced,2,2,8,No
+618,26,Sales,2,2,4306,29,No,3,3,5,Divorced,0,0,5,No
+1801,46,Sales,2,2,7991,26,No,2,3,3,Single,2,2,8,No
+1165,29,Sales,1,3,7336,23,No,1,1,3,Married,11,3,1,Yes
+30,21,Research & Development,2,1,1232,15,No,4,3,6,Single,0,0,1,No
+1038,52,Sales,1,5,19845,2,No,4,3,3,Married,32,6,1,Yes
+340,37,Research & Development,2,1,3920,1,No,1,2,2,Married,3,0,2,No
+1936,39,Research & Development,2,2,5151,9,No,1,3,3,Married,10,7,1,No
+1364,27,Sales,3,1,2534,11,No,4,3,4,Married,1,0,8,No
+924,36,Research & Development,1,2,6586,14,Yes,4,2,2,Married,16,4,0,No
+170,49,Research & Development,4,2,6567,20,No,1,2,2,Married,15,5,1,No
+1002,45,Research & Development,2,2,3633,23,Yes,1,3,2,Married,9,0,1,No
+1719,45,Research & Development,2,4,16704,28,No,2,3,2,Single,21,8,1,No
+277,34,Research & Development,4,1,3815,10,Yes,3,4,4,Divorced,5,2,1,No
+1886,35,Research & Development,2,2,4788,16,Yes,2,3,2,Married,3,0,0,No
+1207,33,Human Resources,3,1,3600,2,No,3,3,2,Married,5,1,1,No
+291,32,Sales,4,3,10400,4,No,4,2,2,Married,14,9,1,Yes
+747,30,Sales,5,2,5304,27,No,4,2,2,Divorced,8,7,7,No
+717,34,Research & Development,3,3,8621,9,No,2,4,3,Single,8,7,1,No
+113,23,Sales,1,1,2322,2,No,1,3,3,Divorced,0,0,3,No
+120,51,Sales,4,2,5441,21,Yes,4,1,2,Single,10,1,0,No
+1286,28,Research & Development,4,1,2154,1,Yes,3,2,2,Single,4,0,0,No
+961,31,Research & Development,3,2,5855,12,Yes,4,1,2,Married,9,8,0,No
+725,27,Research & Development,2,3,7412,1,No,1,3,3,Married,9,0,1,No
+869,28,Human Resources,2,1,4936,8,No,4,3,6,Divorced,5,0,1,No
+1845,45,Sales,4,2,5154,2,No,3,4,3,Married,8,5,4,No
+1737,39,Research & Development,3,2,6472,1,Yes,4,3,2,Married,9,5,1,No
+875,42,Research & Development,1,1,2515,2,Yes,4,3,2,Single,2,2,5,No
+446,33,Sales,3,2,4682,10,No,4,2,6,Single,7,0,3,No
+2024,36,Sales,3,3,7644,3,No,4,3,2,Married,9,3,0,No
+1835,38,Sales,4,2,5405,2,Yes,4,2,4,Married,4,0,2,No
+1032,59,Research & Development,3,4,13726,2,Yes,4,3,4,Single,5,4,3,No
+349,29,Sales,2,2,6931,20,No,4,3,2,Divorced,3,0,2,No
+1941,49,Research & Development,1,5,19161,2,No,4,3,3,Married,5,4,3,No
+1040,50,Sales,3,2,6347,1,No,3,3,3,Married,18,0,0,No
+449,27,Sales,1,2,6349,1,Yes,2,3,0,Married,5,1,0,No
+1854,42,Research & Development,4,1,2936,10,No,3,2,1,Married,6,3,3,No
+61,37,Research & Development,2,1,3022,19,No,2,3,1,Married,1,0,4,No
+1257,36,Research & Development,3,1,3692,3,No,2,2,2,Married,11,0,1,No
+574,47,Research & Development,2,2,5070,2,No,4,3,2,Divorced,5,0,5,No
+1975,39,Sales,4,4,13341,15,No,1,3,3,Single,20,11,0,No
+1722,41,Human Resources,3,2,6430,4,No,2,3,4,Married,3,1,6,No
+1421,29,Research & Development,1,3,7553,14,Yes,4,3,1,Single,8,7,0,Yes
+193,38,Research & Development,5,2,4317,3,Yes,3,3,2,Single,3,2,3,No
+471,32,Research & Development,3,1,2370,2,No,2,3,4,Married,8,0,1,No
+1459,31,Research & Development,5,3,7446,1,No,2,3,2,Single,10,4,1,Yes
+1623,21,Research & Development,1,1,3117,5,No,4,3,2,Single,2,2,1,No
+902,43,Research & Development,3,2,5562,1,No,4,2,2,Married,5,2,4,No
+1687,38,Research & Development,2,1,3306,4,No,3,2,5,Married,0,0,7,No
+1656,50,Research & Development,5,3,13269,17,No,1,3,3,Divorced,14,1,5,No
+581,31,Research & Development,1,3,10648,9,No,2,4,6,Divorced,13,0,1,No
+1797,35,Sales,3,2,5813,27,Yes,4,3,2,Single,10,7,1,Yes
+518,37,Research & Development,4,2,4197,10,Yes,2,2,2,Single,1,0,2,No
+458,27,Sales,4,2,6214,8,No,2,3,3,Married,8,0,1,No
+1024,48,Research & Development,4,3,10999,4,No,3,3,3,Single,15,4,7,No
+1937,38,Research & Development,3,2,2133,8,Yes,2,3,3,Divorced,20,0,1,No
+1662,36,Research & Development,4,2,4374,1,No,3,3,6,Married,3,1,0,No
+1434,27,Research & Development,1,1,2099,11,No,1,4,3,Married,5,1,0,No
+1374,34,Research & Development,1,1,2029,26,No,3,3,2,Divorced,5,0,1,No
+746,47,Sales,3,4,13770,3,Yes,3,2,2,Divorced,22,11,9,No
+1674,49,Research & Development,3,1,2587,16,Yes,1,2,2,Divorced,2,2,4,No
+1938,58,Sales,3,4,17875,21,Yes,4,2,2,Married,1,0,4,No
+554,24,Sales,1,1,3202,1,Yes,2,3,4,Single,5,1,1,Yes
+1513,29,Research & Development,1,1,3180,2,No,2,3,3,Married,3,0,0,No
+691,35,Research & Development,4,2,6646,6,No,4,3,3,Single,17,11,1,No
+164,26,Research & Development,3,1,2368,6,No,2,2,3,Married,5,4,1,No
+825,58,Research & Development,4,5,19246,2,Yes,2,3,2,Single,31,13,7,Yes
+1306,45,Research & Development,3,5,18061,25,No,2,3,4,Single,0,0,3,No
+421,38,Research & Development,2,3,12061,25,No,2,3,2,Married,10,0,3,No
+511,22,Research & Development,3,1,2244,11,No,2,3,1,Married,2,1,1,No
+1108,33,Research & Development,3,1,2313,25,Yes,2,3,0,Single,2,2,4,Yes
+567,30,Sales,4,3,8412,22,No,1,3,3,Married,9,7,0,No
+893,38,Sales,3,1,2899,9,No,2,3,3,Married,2,1,0,No
+1185,35,Research & Development,4,1,2376,4,No,4,4,2,Married,2,2,1,No
+1311,30,Research & Development,3,2,4627,6,No,4,3,6,Married,9,6,0,No
+714,27,Sales,1,2,4647,3,Yes,4,3,3,Divorced,6,0,1,No
+1982,23,Research & Development,2,1,2647,12,No,4,4,6,Single,5,1,1,No
+1789,46,Research & Development,4,5,19328,2,Yes,4,3,3,Divorced,2,2,7,No
+764,27,Research & Development,3,2,6811,7,No,1,1,2,Single,7,0,8,No
+584,33,Research & Development,1,1,3408,10,No,4,3,2,Divorced,4,1,7,Yes
+1557,48,Sales,4,2,6439,16,No,3,3,2,Divorced,8,7,8,No
+1766,38,Research & Development,3,2,5811,18,Yes,4,3,2,Married,1,1,3,No
+838,34,Research & Development,4,1,2553,16,No,4,3,3,Single,5,1,1,No
+800,27,Sales,1,2,4342,8,No,4,3,3,Married,4,1,0,No
+680,30,Research & Development,3,1,2083,3,No,3,3,2,Divorced,1,0,1,No
+1681,33,Sales,3,2,5368,16,Yes,4,3,2,Divorced,6,1,1,No
+1111,28,Research & Development,3,1,2596,1,No,2,3,2,Divorced,1,0,1,Yes
+2023,23,Sales,3,1,1790,9,No,1,2,3,Married,1,1,1,Yes
+987,47,Research & Development,4,2,5067,16,Yes,3,4,3,Divorced,19,2,1,No
+116,51,Research & Development,4,1,2075,9,No,4,3,4,Married,4,0,3,No
+1596,35,Research & Development,3,2,3407,28,No,3,2,3,Married,10,6,1,No
+297,30,Research & Development,3,1,2657,3,Yes,1,3,5,Single,5,0,5,Yes
+837,38,Research & Development,3,2,6288,12,No,1,2,3,Divorced,4,1,2,No
+538,25,Research & Development,3,1,4031,3,No,1,3,5,Married,2,0,5,Yes
+1003,47,Sales,2,2,4163,4,Yes,4,3,0,Single,9,0,1,No
+1867,48,Research & Development,3,5,19665,10,No,2,3,3,Married,22,12,4,No
+899,35,Research & Development,3,3,10903,25,No,2,3,2,Married,13,4,3,No
+608,26,Human Resources,4,1,2741,17,Yes,3,2,2,Divorced,7,1,0,Yes
+727,32,Research & Development,2,3,11159,3,No,4,3,6,Single,7,7,3,No
+1164,35,Human Resources,4,1,4323,8,No,3,1,2,Single,5,1,1,No
+1458,39,Research & Development,3,1,3646,2,Yes,1,4,2,Single,1,0,2,Yes
+807,40,Research & Development,2,2,4244,2,No,2,3,2,Married,8,3,1,No
+1241,30,Research & Development,3,1,3579,1,Yes,2,3,2,Married,11,5,0,No
+1239,40,Sales,3,2,6852,10,No,2,4,2,Divorced,5,1,7,No
+1083,26,Research & Development,2,1,3955,1,No,1,3,2,Married,5,1,1,No
+484,21,Sales,2,1,2610,9,No,4,2,3,Single,3,2,1,No
+699,36,Research & Development,2,2,8847,9,Yes,2,3,2,Divorced,3,0,2,No
+1947,28,Research & Development,3,1,2144,16,No,3,2,3,Single,5,1,1,No
+1504,28,Research & Development,2,1,2561,2,No,1,2,2,Single,0,0,7,Yes
+1780,21,Sales,1,1,2679,7,No,2,3,3,Single,1,1,1,Yes
+521,40,Research & Development,3,2,3448,2,No,3,3,3,Married,1,0,6,No
+1114,33,Sales,3,2,4302,7,No,2,3,3,Married,3,0,0,No
+1860,42,Research & Development,3,1,3968,8,No,3,3,3,Single,0,0,4,No
+174,50,Sales,3,3,9208,12,No,4,3,3,Single,2,2,4,No
+288,46,Research & Development,4,3,9396,1,No,1,3,3,Divorced,4,0,7,No
+701,20,Research & Development,1,1,1009,10,Yes,3,3,5,Single,1,1,1,Yes
+2046,45,Sales,3,2,4850,20,No,3,3,3,Single,5,0,8,No
+1844,29,Human Resources,3,1,2335,13,Yes,1,3,3,Divorced,2,2,4,Yes
+439,32,Research & Development,4,2,5055,2,No,4,2,0,Single,7,0,7,No
+600,35,Sales,3,2,4717,1,No,3,3,2,Married,11,6,9,No
+659,42,Research & Development,4,2,4089,2,No,4,3,4,Married,10,2,1,No
+342,37,Research & Development,3,3,10048,10,No,3,3,5,Divorced,1,0,6,Yes
+1829,40,Research & Development,3,2,4448,12,No,1,3,3,Divorced,7,7,2,No
+1907,56,Research & Development,2,1,2587,24,No,4,3,3,Single,4,1,1,Yes
+256,34,Research & Development,1,2,9547,2,No,3,2,2,Married,10,1,1,No
+524,31,Research & Development,2,2,4306,7,No,1,1,5,Married,13,3,1,No
+531,39,Research & Development,1,5,19197,1,Yes,3,3,3,Divorced,21,1,1,No
+1577,34,Research & Development,4,1,2972,7,No,4,1,4,Single,1,0,1,No
+1015,30,Research & Development,2,3,11416,8,Yes,1,2,4,Married,8,1,0,No
+1401,52,Research & Development,2,4,13247,28,Yes,3,2,3,Married,5,0,2,No
+689,37,Research & Development,3,3,9434,3,No,3,3,2,Married,10,7,1,No
+865,32,Research & Development,2,2,5175,8,No,3,2,3,Married,5,1,5,No
+1670,33,Sales,4,2,5505,2,No,4,3,5,Divorced,6,0,1,No
+1156,18,Research & Development,1,1,1904,8,No,3,3,0,Single,0,0,1,Yes
+328,33,Research & Development,2,1,2707,2,No,1,4,3,Married,9,1,7,Yes
+1994,33,Research & Development,2,1,2008,1,No,3,2,2,Divorced,1,0,1,No
+861,30,Research & Development,4,1,3761,5,No,4,2,3,Divorced,5,0,9,No
+513,36,Sales,2,3,7596,2,No,3,3,2,Married,10,9,1,No
+1985,40,Research & Development,3,2,6323,11,No,3,4,2,Married,10,9,1,No
+218,27,Research & Development,3,1,2024,9,No,2,1,1,Divorced,2,2,6,No
+1263,48,Research & Development,3,5,18265,1,No,4,4,3,Single,1,0,6,No
+1787,37,Sales,2,2,4189,9,No,2,3,2,Married,5,0,1,No
+249,50,Research & Development,3,1,3690,1,No,3,2,2,Married,3,0,2,No
+686,26,Research & Development,3,1,2659,6,Yes,4,3,2,Married,3,0,1,No
+517,42,Research & Development,4,1,2576,1,No,1,3,5,Divorced,5,1,3,No
+1018,26,Research & Development,2,2,5472,2,No,4,3,2,Married,8,1,1,No
+143,25,Research & Development,1,1,2889,7,No,4,3,2,Married,2,2,1,No
+723,50,Sales,2,2,6796,8,Yes,3,3,4,Married,4,1,3,Yes
+964,40,Research & Development,4,1,3617,9,Yes,2,3,2,Divorced,1,0,8,No
+1550,40,Human Resources,2,4,16437,6,Yes,4,3,2,Single,21,7,1,No
+145,51,Research & Development,4,3,7484,1,No,1,2,1,Single,13,12,3,No
+741,28,Research & Development,2,1,2216,1,Yes,2,3,4,Single,7,3,7,Yes
+1212,40,Sales,4,2,4327,2,No,2,3,2,Married,0,0,5,No
+1080,46,Research & Development,4,2,4615,8,Yes,1,3,2,Divorced,16,1,8,No
+1346,40,Research & Development,3,2,4661,2,No,4,3,4,Single,9,8,1,No
+969,33,Research & Development,3,2,6949,1,No,4,3,3,Single,5,1,0,No
+23,53,Sales,4,4,15427,2,No,4,3,3,Married,25,3,2,No
+508,30,Sales,1,1,2476,2,No,2,3,3,Married,1,0,1,No
+1548,40,Sales,2,2,5473,9,No,1,4,5,Married,8,7,0,No
+343,39,Research & Development,4,3,10938,2,No,3,3,1,Single,19,11,0,No
+1952,26,Research & Development,3,1,2867,1,No,1,2,6,Single,7,7,0,No
+316,52,Research & Development,3,1,3212,2,No,4,2,3,Single,2,2,7,No
+1979,31,Research & Development,3,3,11031,10,No,3,4,2,Married,11,4,4,No
+13,36,Research & Development,3,2,5237,27,No,3,2,3,Married,7,7,6,No
+1382,38,Research & Development,3,1,2610,7,No,3,3,2,Divorced,4,0,1,No
+1334,42,Research & Development,1,4,17861,2,Yes,3,2,3,Married,20,2,0,No
+1152,38,Human Resources,3,1,2844,1,No,3,4,2,Married,7,5,1,No
+909,39,Human Resources,3,2,5204,2,No,4,3,2,Married,5,0,8,No
+1878,22,Research & Development,1,1,2472,7,Yes,2,3,2,Single,1,0,1,Yes
+1714,24,Human Resources,1,1,1555,22,No,3,3,2,Married,1,0,1,Yes
+820,47,Research & Development,2,4,16752,2,Yes,4,2,3,Married,26,3,1,No
+913,44,Research & Development,2,1,2559,9,Yes,1,3,0,Married,8,7,1,No
+1007,46,Research & Development,2,3,10845,7,No,3,3,3,Divorced,8,0,6,No
+590,34,Human Resources,3,3,9950,23,Yes,1,3,2,Divorced,3,0,9,Yes
+986,40,Sales,3,4,13194,24,Yes,2,2,2,Single,1,0,4,Yes
+1568,30,Sales,4,3,9250,29,No,2,3,3,Married,4,1,3,No
+944,49,Research & Development,2,3,7403,8,No,2,2,3,Married,26,1,4,No
+1578,55,Sales,5,5,19586,26,No,4,3,3,Married,36,2,1,No
+299,30,Sales,4,2,6696,26,No,1,2,5,Single,6,0,5,Yes
+202,40,Research & Development,3,2,5605,26,No,2,3,2,Divorced,20,2,1,No
+224,27,Research & Development,3,1,2566,3,Yes,3,2,2,Divorced,1,0,1,No
+96,32,Research & Development,3,2,6220,1,No,2,3,3,Married,10,0,1,No
+862,53,Sales,2,3,10934,7,Yes,4,3,3,Married,5,0,7,No
+1931,27,Research & Development,4,1,2226,2,No,2,2,3,Married,5,1,1,No
+604,31,Sales,1,2,6582,2,Yes,4,4,2,Single,6,0,4,No
+1312,36,Research & Development,4,3,7094,10,No,3,3,0,Married,7,1,3,No
+1645,35,Sales,2,2,5440,15,Yes,4,2,2,Divorced,2,2,6,Yes
+1998,42,Research & Development,4,2,5410,18,Yes,1,2,3,Divorced,4,1,6,No
+1708,41,Sales,3,3,9241,6,No,3,3,3,Single,10,8,1,No
+684,45,Sales,4,2,4286,26,No,1,3,4,Married,1,0,2,Yes
+1563,38,Human Resources,4,2,6077,10,No,3,3,2,Married,6,1,3,No
+889,32,Sales,2,2,6524,5,No,2,3,3,Married,10,5,1,No
+1782,38,Research & Development,2,1,3702,6,No,3,3,3,Married,5,0,1,No
+1836,26,Sales,3,2,4684,10,No,4,3,4,Single,5,1,1,No
+1,41,Sales,2,2,5993,1,Yes,4,1,0,Single,6,0,8,Yes
+868,37,Sales,4,2,6334,16,No,3,3,2,Divorced,1,0,4,No
+1419,29,Human Resources,3,3,7988,17,No,1,2,3,Single,10,0,1,No
+671,44,Research & Development,4,5,19513,3,Yes,4,4,2,Married,2,0,4,No
+1761,31,Sales,4,3,8161,16,No,3,3,2,Married,1,0,2,Yes
+64,48,Research & Development,2,3,5381,1,Yes,3,3,2,Single,1,0,9,Yes
+722,32,Sales,3,2,5396,10,No,4,2,2,Single,10,0,1,No
+2026,56,Research & Development,4,2,6306,1,No,3,2,2,Divorced,13,1,1,No
+1237,36,Research & Development,3,3,10252,1,Yes,1,3,2,Divorced,7,7,2,No
+1248,19,Research & Development,3,1,1859,10,Yes,2,4,2,Single,1,0,1,Yes
+1707,24,Research & Development,3,1,4401,9,No,3,3,1,Married,5,0,1,No
+789,36,Sales,4,3,7587,8,No,1,3,1,Single,10,0,1,No
+1399,25,Sales,1,2,6232,18,No,3,2,3,Married,3,1,2,No
+1865,29,Human Resources,1,1,2804,6,No,2,3,3,Married,1,0,1,No
+97,36,Research & Development,3,1,3038,6,No,4,3,3,Married,1,0,3,No
+766,29,Sales,3,1,2297,10,No,2,3,2,Divorced,2,2,1,No
+128,24,Sales,2,2,4999,3,No,3,2,2,Married,3,0,0,No
+2010,32,Research & Development,4,1,2837,29,No,2,3,3,Single,6,4,1,No
+2022,39,Research & Development,3,5,19431,9,No,4,2,3,Single,6,1,2,No
+1678,41,Sales,2,3,7082,23,Yes,3,3,2,Single,2,0,3,No
+1217,46,Research & Development,2,5,19081,15,No,2,3,2,Married,4,0,5,No
+454,29,Research & Development,4,1,2119,8,Yes,1,2,4,Married,7,0,1,Yes
+587,31,Research & Development,3,3,9824,20,No,3,3,2,Married,1,0,3,Yes
+1503,47,Sales,3,2,4591,14,Yes,3,2,4,Married,5,1,3,No
+828,28,Research & Development,4,1,4382,2,No,3,2,3,Single,2,2,6,Yes
+132,44,Research & Development,3,2,2042,23,No,2,4,3,Married,3,1,4,No
+932,39,Research & Development,3,1,2404,6,Yes,1,1,2,Married,2,2,7,Yes
+292,30,Research & Development,1,3,8474,1,No,3,3,2,Single,11,5,1,No
+321,59,Human Resources,2,1,2267,6,No,3,2,2,Married,2,2,8,No
+1102,28,Research & Development,2,1,2207,15,No,3,2,5,Divorced,4,2,1,No
+1132,39,Research & Development,3,2,6782,9,No,2,2,2,Single,5,0,9,No
+738,50,Sales,4,1,3875,8,No,2,3,2,Married,2,2,7,No
+1039,44,Sales,3,4,13320,28,Yes,4,3,2,Married,12,11,3,No
+1101,33,Research & Development,4,2,4508,29,No,3,3,4,Single,13,3,1,Yes
+226,50,Research & Development,3,5,19926,11,No,2,3,5,Single,5,4,3,No
+235,19,Sales,1,1,2325,1,No,1,4,5,Single,0,0,0,Yes
+605,42,Research & Development,3,3,7406,24,Yes,1,2,5,Married,10,5,1,No
+1582,38,Sales,3,2,9924,14,No,2,3,3,Married,9,7,0,No
+323,50,Sales,4,5,19517,1,No,4,2,3,Divorced,7,0,3,No
+758,23,Research & Development,1,1,2500,9,No,1,4,2,Married,4,0,1,No
+690,29,Sales,2,2,5561,3,No,3,2,5,Married,6,1,1,No
+1996,31,Sales,2,1,3067,2,No,3,3,1,Married,2,1,0,No
+39,33,Research & Development,3,1,2496,2,No,4,3,3,Single,1,0,4,No
+1852,29,Research & Development,1,1,3812,20,No,4,4,3,Married,11,3,1,No
+1650,29,Sales,3,2,5869,10,No,3,3,2,Single,5,1,9,No
+192,45,Research & Development,3,1,3452,29,No,4,2,2,Single,6,0,5,No
+336,45,Research & Development,3,5,19202,1,No,4,3,2,Married,24,1,0,No
+1594,36,Research & Development,4,2,5562,6,Yes,1,3,3,Married,3,0,3,No
+77,37,Research & Development,4,2,5993,1,No,3,4,2,Divorced,7,0,1,No
+1692,32,Research & Development,4,1,1393,2,No,2,3,2,Single,1,0,1,Yes
+1494,24,Research & Development,3,1,3172,9,Yes,1,2,2,Single,0,0,2,Yes
+395,28,Research & Development,2,1,3310,8,No,4,3,3,Single,5,0,1,No
+1905,34,Research & Development,4,1,2307,16,Yes,1,3,2,Married,5,3,1,Yes
+1558,29,Research & Development,3,1,2451,9,No,3,2,2,Married,1,0,6,No
+1049,45,Human Resources,4,1,2177,24,No,2,3,3,Single,6,0,1,No
+1298,30,Research & Development,2,2,4695,9,Yes,3,3,3,Single,8,1,7,No
+45,24,Research & Development,3,1,2293,1,Yes,4,2,2,Married,2,2,2,Yes
+493,31,Research & Development,4,1,2657,9,Yes,2,3,5,Single,2,2,0,No
+303,54,Sales,3,2,5940,3,No,1,3,4,Married,6,0,2,No
+378,37,Sales,4,2,6502,6,No,4,4,5,Married,5,0,4,No
+53,35,Research & Development,2,1,1951,4,No,4,3,3,Divorced,1,0,1,No
+1697,60,Research & Development,4,3,10883,1,No,4,4,2,Divorced,1,0,3,No
+1221,36,Research & Development,4,1,2741,6,No,3,3,4,Divorced,7,1,1,No
+2056,39,Sales,1,4,12031,24,No,4,2,2,Married,20,9,0,No
+15,29,Research & Development,2,2,4193,15,Yes,3,3,3,Single,9,0,0,No
+700,27,Research & Development,4,1,2045,3,No,4,3,0,Single,4,1,0,No
+1119,38,Sales,4,3,8740,10,Yes,3,3,2,Divorced,8,2,0,No
+1242,42,Research & Development,5,3,13191,26,Yes,1,3,6,Married,1,0,3,No
+10,59,Research & Development,3,1,2670,3,Yes,1,2,3,Married,1,0,4,No
+1109,42,Research & Development,2,4,17665,2,No,1,3,3,Married,22,13,0,No
+1107,26,Research & Development,3,1,2377,21,No,3,2,0,Divorced,1,0,1,Yes
+466,41,Research & Development,3,2,6032,6,Yes,2,3,3,Single,5,1,6,No
+577,35,Research & Development,3,1,4230,22,No,3,3,2,Single,5,4,0,No
+482,57,Research & Development,4,2,6755,1,No,3,3,2,Married,3,1,2,No
+1252,31,Research & Development,3,2,6812,24,No,1,3,2,Single,10,1,1,No
+140,59,Human Resources,4,5,18844,2,No,4,3,3,Married,3,2,9,No
+1344,34,Research & Development,3,3,8500,9,No,4,2,0,Divorced,9,1,0,No
+281,40,Research & Development,2,2,2741,19,Yes,4,4,2,Married,7,3,8,No
+1103,34,Research & Development,1,2,7756,3,No,4,2,1,Single,6,0,0,No
+999,41,Research & Development,3,5,19419,9,No,3,4,2,Divorced,18,0,2,No
+1100,35,Sales,3,3,9582,4,Yes,1,3,2,Single,8,4,0,Yes
+381,35,Research & Development,3,3,11996,22,No,2,2,6,Divorced,7,6,7,No
+975,35,Sales,3,2,4601,18,No,3,3,3,Married,5,1,1,No
+369,25,Research & Development,2,2,4000,5,No,1,3,2,Divorced,6,1,1,No
+1473,49,Research & Development,4,2,6651,5,No,3,2,0,Married,3,1,2,No
+1880,36,Sales,4,2,5673,10,Yes,3,3,4,Married,10,1,1,No
+622,26,Research & Development,3,1,2340,24,Yes,4,1,3,Single,1,0,1,Yes
+131,58,Sales,4,4,13872,10,No,3,2,1,Single,37,1,0,No
+293,27,Sales,3,2,9981,20,No,3,3,2,Single,7,0,1,No
+1292,42,Research & Development,4,2,2372,7,Yes,2,3,2,Married,1,0,6,No
+366,29,Sales,3,2,6644,2,No,2,3,2,Married,0,0,2,No
+1027,27,Research & Development,4,2,4227,2,No,4,3,2,Married,3,2,0,No
+1803,42,Research & Development,3,2,5538,13,No,1,2,2,Married,0,0,5,No
+585,30,Sales,1,1,2983,7,No,2,3,3,Single,3,1,0,No
+657,20,Research & Development,3,1,2836,1,No,2,4,0,Single,1,0,1,No
+8,32,Research & Development,2,1,3068,2,No,4,2,2,Single,7,3,0,No
+1279,21,Research & Development,2,1,2625,10,No,3,1,2,Single,2,2,1,Yes
+1371,27,Sales,1,2,5071,2,No,4,3,3,Single,6,0,3,No
+614,18,Sales,3,1,1878,5,Yes,2,3,3,Single,0,0,1,Yes
+405,18,Research & Development,3,1,1420,3,No,3,3,2,Single,0,0,1,Yes
+121,30,Sales,2,2,5209,4,Yes,2,2,4,Divorced,11,2,1,No
+1772,41,Research & Development,4,1,2289,9,No,1,3,2,Divorced,5,0,1,No
+1486,28,Sales,3,1,2909,1,No,3,4,3,Married,3,1,3,Yes
+104,30,Research & Development,1,2,5126,1,Yes,4,2,1,Married,10,3,1,No
+1079,21,Research & Development,3,1,1416,10,No,1,2,6,Single,1,1,1,Yes
+1052,36,Research & Development,3,2,4834,15,No,3,2,3,Divorced,1,0,7,Yes
+207,32,Sales,3,3,8998,8,No,4,3,2,Single,9,3,1,No
+1006,38,Research & Development,1,1,2684,10,No,3,2,0,Married,2,0,0,No
+2016,32,Sales,4,3,10422,1,No,4,3,3,Married,14,5,1,No
+1850,27,Research & Development,2,1,2379,5,Yes,4,2,3,Single,5,0,0,No
+463,29,Sales,1,2,8268,10,Yes,2,3,2,Divorced,7,1,1,No
+94,29,Research & Development,3,1,2703,2,No,2,3,3,Married,5,0,0,No
+817,33,Research & Development,3,3,11691,7,No,3,4,3,Married,13,3,0,No
+1591,50,Sales,3,5,19331,9,Yes,3,3,2,Married,1,0,4,No
+78,32,Research & Development,3,2,6162,1,Yes,4,3,3,Married,9,7,1,No
+1790,36,Research & Development,3,3,8321,10,Yes,1,3,1,Married,12,5,7,No
+1682,36,Research & Development,4,2,5347,26,No,3,2,2,Married,3,0,6,No
+382,38,Sales,2,2,5605,7,Yes,1,3,3,Divorced,8,7,1,No
+1372,55,Sales,4,4,13695,13,Yes,3,2,2,Single,19,3,6,Yes
+197,30,Research & Development,3,1,3204,5,No,1,3,3,Divorced,3,2,5,No
+264,45,Research & Development,2,4,16792,2,No,4,3,1,Married,20,11,9,No
+515,37,Research & Development,3,1,3034,14,No,1,2,2,Divorced,18,12,1,No
+408,51,Research & Development,3,2,5482,2,No,2,3,3,Divorced,4,1,5,No
+1211,30,Sales,4,2,4115,29,No,1,3,3,Divorced,4,0,8,No
+283,29,Sales,3,3,7639,27,No,4,2,3,Married,10,1,1,Yes
+1396,32,Sales,1,2,4078,2,Yes,2,2,3,Married,3,1,0,No
+1871,39,Research & Development,4,2,3902,19,No,4,3,2,Divorced,2,2,8,No
+1394,37,Research & Development,1,1,2996,4,Yes,3,3,2,Married,6,1,7,No
+949,36,Research & Development,4,1,4678,7,No,4,3,6,Single,6,0,2,No
+950,38,Research & Development,3,3,13582,1,No,1,3,3,Married,15,5,1,No
+1466,48,Sales,3,2,5486,7,No,1,3,3,Divorced,2,2,4,No
+792,26,Research & Development,2,1,4364,1,No,4,3,2,Divorced,2,2,3,No
+252,33,Research & Development,3,1,2756,14,No,2,3,5,Married,8,1,1,No
+223,57,Research & Development,2,3,9439,24,Yes,4,1,2,Divorced,5,1,3,No
+1675,38,Research & Development,3,1,2440,2,No,2,3,3,Single,4,3,1,No
+1408,42,Human Resources,3,4,16799,10,No,1,3,5,Married,20,0,0,No
+481,36,Sales,4,3,9699,3,No,4,3,2,Married,13,1,4,No
+1282,51,Sales,3,5,19847,9,Yes,2,2,5,Divorced,29,11,4,No
+425,45,Research & Development,3,3,5210,7,No,1,3,2,Divorced,24,9,1,No
+2048,40,Research & Development,4,1,2809,2,No,3,3,2,Single,2,2,2,No
+1188,43,Sales,3,2,5346,9,No,3,2,2,Single,4,1,8,Yes
+75,35,Research & Development,4,1,4014,23,Yes,1,3,3,Married,2,2,3,No
+1275,26,Research & Development,2,1,2875,4,Yes,4,2,2,Single,8,2,1,No
+1736,31,Research & Development,1,2,5238,24,No,4,2,3,Single,5,1,2,No
+2017,37,Research & Development,3,3,13744,10,Yes,4,3,2,Married,16,6,1,No
+1356,34,Sales,2,2,6125,15,No,1,4,6,Single,10,9,1,No
+730,53,Research & Development,3,4,14814,7,No,3,3,3,Married,5,1,3,No
+1740,40,Sales,4,5,19833,7,No,2,2,3,Single,21,12,1,No
+1716,47,Sales,3,4,12936,9,No,3,1,3,Married,23,14,7,Yes
+475,30,Sales,2,2,4736,25,Yes,3,4,2,Married,2,2,7,No
+941,31,Sales,4,1,2329,7,No,3,4,2,Married,7,5,3,No
+776,52,Sales,4,4,16856,3,No,1,4,3,Married,34,1,1,No
+384,26,Research & Development,3,2,6397,1,No,2,1,6,Divorced,6,1,1,No
+1642,44,Human Resources,5,2,5743,1,Yes,4,3,3,Married,10,0,4,No
+864,45,Sales,3,3,10761,9,Yes,1,3,2,Divorced,5,0,4,No
+1016,20,Research & Development,3,1,2600,11,Yes,1,3,2,Single,1,0,1,Yes
+221,28,Research & Development,3,1,2713,21,No,4,1,2,Married,5,0,1,No
+1390,39,Sales,4,2,6120,21,Yes,4,4,2,Married,5,1,3,No
+1631,37,Research & Development,3,2,5768,19,No,3,2,2,Married,4,0,3,No
+1673,31,Sales,4,2,5476,5,No,4,3,2,Married,10,0,1,No
+804,34,Research & Development,4,1,4381,2,No,1,3,3,Single,6,1,1,No
+635,37,Research & Development,4,2,6447,1,No,2,2,2,Married,6,4,6,No
+1301,28,Research & Development,3,1,2080,1,No,1,2,2,Single,3,1,2,No
+423,31,Research & Development,4,1,4821,5,Yes,4,3,4,Married,5,0,0,No
+1317,50,Research & Development,3,4,16880,28,Yes,1,3,2,Married,3,1,4,No
+1767,43,Research & Development,3,1,2437,17,Yes,3,3,4,Married,1,0,9,Yes
+667,27,Sales,1,1,3041,2,No,1,3,3,Divorced,4,0,0,Yes
+240,45,Sales,2,2,5006,4,Yes,1,4,3,Divorced,5,0,4,No
+148,54,Human Resources,3,4,17328,26,Yes,4,3,3,Single,5,4,2,No
+2003,35,Research & Development,4,1,2660,11,Yes,3,3,3,Married,2,2,7,No
+982,30,Sales,2,3,7264,8,No,3,4,2,Divorced,8,7,5,No
+1605,22,Research & Development,2,1,2814,26,Yes,3,2,2,Married,4,1,1,No
+1973,55,Human Resources,4,5,19636,26,Yes,2,3,0,Married,10,1,4,No
+1830,54,Research & Development,4,2,6854,7,No,4,2,2,Married,7,1,4,No
+308,31,Research & Development,4,2,4345,1,No,3,3,2,Married,5,1,0,No
+922,20,Sales,3,1,2044,2,No,3,2,3,Single,2,0,1,Yes
+2,49,Research & Development,1,2,5130,8,No,2,3,3,Married,10,1,1,No
+529,37,Research & Development,5,2,4449,25,Yes,3,3,2,Married,13,10,3,No
+1992,25,Research & Development,1,1,3977,2,Yes,3,2,2,Divorced,2,0,6,No
+1586,29,Research & Development,1,1,4723,3,Yes,1,3,3,Single,10,1,1,No
+1875,28,Sales,3,1,2856,3,No,2,3,3,Married,1,0,1,No
+227,41,Research & Development,3,1,2451,14,No,3,3,2,Divorced,9,1,4,No
+947,31,Sales,2,2,6932,20,No,3,2,2,Married,9,0,1,No
+1479,30,Sales,1,2,5301,16,No,3,2,2,Married,2,2,8,No
+286,36,Research & Development,1,1,2153,18,No,4,3,2,Single,8,1,1,No
+1250,54,Research & Development,3,4,17779,3,No,4,3,2,Married,10,0,3,No
+1125,38,Sales,2,3,7351,2,No,2,3,2,Single,1,0,7,No
+271,38,Research & Development,4,2,6553,2,No,3,3,3,Married,1,0,9,No
+12,38,Research & Development,3,3,9526,23,No,3,3,2,Single,9,1,0,No
+1216,28,Research & Development,4,1,3196,19,No,1,3,2,Married,6,3,1,No
+1047,34,Sales,4,2,9725,1,No,4,2,2,Divorced,15,0,0,No
+479,36,Sales,5,2,6653,1,No,4,3,6,Single,1,0,4,No
+1868,29,Research & Development,2,1,2439,24,Yes,4,2,3,Single,1,1,1,Yes
+450,54,Research & Development,4,2,4869,20,No,3,2,4,Single,4,0,3,No
+407,36,Research & Development,4,1,3688,18,No,4,3,2,Married,1,0,4,No
+2045,36,Sales,4,2,6652,11,No,4,2,2,Married,6,0,4,No
+1574,32,Research & Development,4,2,4087,1,No,1,2,3,Married,6,1,4,No
+732,60,Sales,4,2,5405,16,No,1,3,1,Single,2,2,8,No
+1798,33,Research & Development,4,1,3143,8,No,1,3,1,Married,10,7,6,No
+1668,38,Research & Development,3,2,4735,1,No,4,4,4,Married,13,2,7,No
+1202,29,Research & Development,1,1,2168,15,Yes,4,2,2,Married,5,1,0,No
+682,53,Sales,1,2,8381,1,No,1,4,2,Single,14,8,7,No
+389,55,Research & Development,2,2,5415,20,Yes,4,3,4,Married,10,0,3,No
+491,50,Research & Development,3,3,10496,10,No,4,3,2,Single,4,1,6,No
+63,35,Research & Development,1,1,2269,8,No,4,3,2,Married,1,0,1,No
+1869,46,Sales,3,3,7314,10,No,2,3,2,Married,8,0,5,Yes
+1684,23,Research & Development,1,1,3989,8,Yes,3,3,2,Single,5,1,1,Yes
+126,54,Research & Development,4,3,13549,2,No,3,1,5,Married,4,0,9,No
+952,25,Sales,2,1,2413,19,Yes,2,3,2,Married,1,0,1,Yes
+377,28,Research & Development,3,1,2070,9,No,4,2,3,Married,5,0,1,No
+112,56,Research & Development,3,3,7260,7,No,4,2,3,Single,6,0,4,No
+1200,44,Research & Development,4,1,2936,10,Yes,3,3,4,Single,6,0,1,Yes
+341,45,Research & Development,4,2,6434,7,No,3,3,1,Married,3,0,4,No
+983,38,Sales,3,2,5666,10,Yes,4,3,1,Single,5,1,1,No
+1576,48,Research & Development,4,1,2367,15,No,1,2,3,Married,8,7,8,No
+677,33,Sales,4,2,7104,8,No,3,3,3,Divorced,5,1,0,No
+729,40,Sales,4,3,10475,5,Yes,1,3,2,Married,18,1,5,No
+282,38,Research & Development,1,2,6673,29,Yes,1,3,2,Married,1,0,7,Yes
+2037,41,Sales,3,2,8938,3,No,2,3,5,Divorced,5,0,2,No
+1627,39,Research & Development,2,2,3069,3,No,3,3,3,Divorced,10,0,0,No
+1329,41,Sales,2,2,6151,10,No,2,3,4,Single,19,11,1,No
+992,33,Sales,3,4,17444,17,No,3,3,2,Single,10,6,1,No
+647,24,Research & Development,3,1,2886,7,Yes,3,3,4,Married,6,1,1,Yes
+743,38,Research & Development,3,3,7861,1,Yes,3,4,4,Single,1,0,4,No
+878,36,Human Resources,3,1,2342,8,No,1,3,3,Married,5,0,0,No
+312,29,Sales,1,3,7918,1,No,4,3,5,Married,11,4,1,No
+995,33,Research & Development,1,1,3452,13,No,4,3,4,Single,3,0,3,No
+564,29,Research & Development,4,3,11935,3,No,3,3,2,Married,10,0,1,No
+133,37,Human Resources,4,1,2073,6,Yes,1,3,3,Divorced,3,0,4,Yes
+461,38,Research & Development,2,3,11510,15,Yes,4,3,3,Divorced,11,2,0,No
+1712,45,Research & Development,1,3,10748,1,No,3,2,3,Married,23,14,3,No
+812,24,Research & Development,3,1,2694,9,No,2,3,4,Divorced,1,0,1,No
+958,36,Research & Development,4,1,2519,2,No,3,3,6,Single,11,3,4,No
+26,24,Research & Development,2,2,4011,11,No,3,2,5,Divorced,4,1,0,No
+880,35,Research & Development,3,3,10685,9,Yes,3,3,2,Married,17,5,1,No
+867,52,Research & Development,4,4,13826,25,No,4,3,3,Married,9,0,3,No
+799,54,Research & Development,4,2,5485,19,Yes,1,3,4,Divorced,5,1,9,No
+86,45,Research & Development,3,3,9724,7,No,1,3,2,Divorced,1,0,2,No
+1618,39,Research & Development,5,2,5377,10,No,1,3,3,Married,7,7,2,No
+606,45,Sales,3,2,4805,2,No,2,4,3,Married,8,3,0,No
+881,35,Research & Development,4,1,2022,25,Yes,2,2,3,Divorced,10,7,1,Yes
+429,39,Research & Development,1,4,17068,10,Yes,1,3,3,Married,21,11,1,No
+649,34,Research & Development,2,1,3622,1,Yes,4,3,3,Married,6,1,1,No
+302,45,Sales,3,3,8865,6,No,4,3,2,Single,19,12,6,No
+1987,25,Human Resources,3,1,2187,2,No,2,3,3,Married,2,1,4,No
+380,37,Research & Development,4,3,13603,1,Yes,4,3,2,Divorced,5,0,2,No
+1783,22,Research & Development,1,1,2398,8,Yes,1,3,6,Married,1,0,1,Yes
+1611,45,Research & Development,5,2,5769,5,Yes,1,3,3,Single,10,1,1,No
+1547,42,Research & Development,3,3,10124,2,Yes,4,1,3,Married,20,13,2,No
+247,34,Research & Development,2,1,2311,27,No,2,3,3,Single,3,1,2,No
+775,34,Research & Development,5,2,5121,8,No,1,3,3,Divorced,0,0,3,No
+1677,49,Research & Development,3,4,15379,1,No,3,3,2,Single,8,0,4,No
+83,36,Research & Development,3,3,10096,8,No,3,3,2,Divorced,17,12,1,No
+346,29,Research & Development,3,1,2340,15,No,4,3,1,Single,6,1,1,No
+1162,27,Research & Development,3,1,2539,6,No,3,3,0,Married,4,2,1,No
+1890,36,Human Resources,1,2,3886,2,No,4,2,2,Single,10,0,1,No
+1492,35,Sales,1,1,2404,7,No,3,3,3,Married,1,0,1,No
+525,43,Research & Development,3,1,2258,21,No,4,3,1,Married,3,1,7,No
+1564,35,Research & Development,3,1,2450,1,No,1,3,3,Single,3,1,1,No
+1050,53,Sales,3,3,7525,2,No,2,3,2,Married,15,6,2,No
+653,31,Sales,4,2,5460,6,No,4,4,4,Divorced,7,5,4,No
+1539,50,Research & Development,5,4,14411,22,Yes,4,3,2,Single,32,13,1,No
+1415,25,Research & Development,3,1,3229,1,No,4,2,2,Married,3,0,4,No
+2062,39,Research & Development,1,3,9991,6,No,1,3,5,Married,7,1,4,No
+28,34,Research & Development,4,3,11994,7,No,2,3,4,Single,12,2,0,No
+845,35,Research & Development,3,3,10221,7,No,3,4,3,Single,8,1,3,No
+1198,20,Research & Development,3,1,3033,3,No,3,2,2,Single,2,1,1,No
+7,27,Research & Development,1,1,3468,2,No,2,3,3,Married,2,2,9,No
+437,27,Sales,3,2,4478,2,Yes,3,3,3,Single,5,0,1,No
+976,52,Research & Development,2,4,17099,1,No,4,2,2,Married,9,7,2,No
+1234,32,Research & Development,3,1,2743,13,No,2,3,2,Married,2,2,1,No
+569,50,Research & Development,4,4,17046,29,No,3,3,2,Married,27,15,0,No
+396,49,Research & Development,4,5,18665,10,Yes,1,3,4,Single,3,1,9,No
+911,32,Research & Development,4,1,2795,25,Yes,4,1,2,Single,1,0,1,Yes
+1285,34,Research & Development,3,2,4444,19,No,2,4,2,Divorced,11,5,4,No
+155,36,Research & Development,2,1,2835,3,No,4,3,2,Divorced,1,0,5,No
+1118,52,Research & Development,4,3,10445,7,No,2,3,4,Single,8,4,7,No
+198,30,Research & Development,1,1,2720,2,No,4,3,3,Single,5,1,0,No
+1824,58,Sales,3,4,16291,2,No,2,2,0,Divorced,16,14,4,No
+809,42,Research & Development,3,5,18430,8,No,4,2,4,Divorced,24,14,1,No
+1757,49,Sales,4,2,4507,11,No,4,4,1,Single,5,0,3,No
+1076,43,Sales,3,3,10798,25,No,4,3,5,Divorced,1,0,5,No
+1474,40,Research & Development,3,1,2345,2,No,3,4,3,Divorced,3,1,2,No
+374,55,Research & Development,3,5,19045,1,Yes,1,3,2,Single,36,4,0,No
+359,32,Research & Development,3,1,2794,7,No,2,1,3,Married,5,0,1,No
+1074,55,Research & Development,1,4,16756,2,No,1,4,3,Single,9,6,7,No
+426,31,Research & Development,4,1,2695,2,Yes,4,1,2,Divorced,2,2,0,No
+1599,43,Research & Development,3,1,4876,27,No,2,3,0,Divorced,6,0,5,No
+1383,34,Research & Development,4,2,6687,2,No,4,4,2,Single,14,4,1,No
+763,40,Research & Development,1,1,2342,2,Yes,4,2,2,Single,4,2,0,No
+1976,42,Research & Development,2,2,4332,23,No,3,3,2,Single,20,3,1,No
+1622,28,Research & Development,3,2,4877,27,No,1,2,5,Divorced,5,0,0,No
+832,40,Research & Development,4,2,5094,16,No,3,3,6,Single,1,0,6,No
+856,35,Research & Development,1,1,2559,27,No,1,2,3,Single,6,1,1,No
+1309,32,Research & Development,2,2,4883,7,No,3,3,3,Married,10,1,1,Yes
+110,34,Research & Development,2,2,4325,1,No,2,3,2,Married,5,1,1,No
+1569,35,Research & Development,3,1,2074,2,Yes,1,3,2,Divorced,1,0,1,Yes
+1657,20,Sales,3,1,2783,2,No,3,3,3,Single,2,2,1,No
+546,52,Research & Development,2,4,16555,4,No,4,1,2,Married,5,1,2,No
+1509,49,Research & Development,2,2,4789,3,No,1,3,3,Married,3,1,4,No
+1471,44,Research & Development,3,1,3162,5,No,3,3,5,Single,5,0,3,No
+990,36,Sales,4,2,5079,8,No,4,3,3,Divorced,7,0,4,No
+1607,32,Research & Development,4,1,3312,5,No,4,3,3,Married,3,0,3,No
+2007,22,Research & Development,2,1,3375,1,No,3,4,2,Single,3,1,0,No
+1161,37,Research & Development,2,2,5731,25,No,4,3,2,Divorced,6,1,7,No
+571,30,Research & Development,3,1,2564,2,No,4,2,2,Single,11,6,0,No
+1549,33,Research & Development,4,2,5207,28,Yes,3,3,3,Married,15,5,1,No
+1909,41,Sales,3,2,4393,8,No,2,3,3,Married,5,1,5,No
+2034,41,Research & Development,4,4,13570,28,No,2,3,3,Married,20,0,0,No
+1143,29,Research & Development,3,1,3291,10,No,2,2,2,Divorced,7,1,0,No
+500,51,Sales,2,2,4936,14,No,4,2,2,Married,7,0,4,No
+1968,53,Sales,4,3,10448,24,Yes,1,2,2,Single,2,2,6,Yes
+920,43,Research & Development,3,2,4765,8,No,2,4,2,Divorced,1,0,4,No
+1928,29,Sales,3,1,1091,24,No,1,3,3,Single,1,0,1,Yes
+772,32,Research & Development,4,2,5309,24,No,4,3,2,Married,10,4,1,No
+65,28,Research & Development,4,1,3441,5,Yes,3,2,3,Single,2,2,1,Yes
+1405,27,Research & Development,4,1,2394,17,Yes,3,3,2,Single,8,7,1,Yes
+314,35,Sales,3,3,8789,1,No,3,4,3,Single,10,0,1,No
+827,42,Research & Development,2,2,6062,1,Yes,4,3,4,Married,4,0,9,No
+153,34,Research & Development,3,3,11631,5,No,1,3,6,Single,11,5,2,No
+879,25,Sales,1,2,4194,3,Yes,1,3,3,Married,5,0,1,No
+18,34,Research & Development,2,1,2661,19,No,4,3,2,Divorced,2,1,0,No
+655,27,Research & Development,4,1,2187,6,No,3,2,5,Divorced,5,0,0,No
+1807,34,Research & Development,4,2,5346,9,No,1,2,3,Married,7,0,4,Yes
+325,33,Research & Development,3,1,2436,14,Yes,4,1,2,Married,5,0,5,Yes
+1619,27,Research & Development,3,1,4066,19,No,1,3,3,Divorced,7,0,1,No
+1172,35,Research & Development,4,1,2258,1,No,3,3,2,Married,8,1,6,No
+204,35,Sales,5,3,7295,1,No,2,3,3,Married,10,0,1,No
+1592,23,Research & Development,3,1,2073,10,No,3,3,2,Married,2,2,2,No
+1553,45,Research & Development,4,3,7441,1,No,2,3,4,Divorced,10,7,1,No
+355,31,Research & Development,2,1,3479,29,No,2,4,2,Single,5,1,0,Yes
+2000,47,Research & Development,1,3,11957,1,No,2,1,3,Married,13,5,0,No
+363,46,Sales,3,4,16872,2,Yes,2,2,2,Married,7,7,3,No
+347,42,Research & Development,2,2,6545,17,Yes,1,3,1,Single,3,0,3,No
+1380,35,Sales,4,2,4614,18,Yes,3,2,0,Married,4,3,0,Yes
+505,55,Research & Development,3,4,16659,2,Yes,4,3,2,Single,5,1,2,No
+1289,34,Human Resources,3,2,4490,11,No,2,4,5,Married,10,1,4,No
+101,45,Research & Development,4,3,13245,6,Yes,1,4,3,Married,0,0,4,No
+1955,32,Research & Development,4,2,6667,15,No,4,3,6,Divorced,5,1,5,No
+1352,51,Human Resources,3,4,14026,5,Yes,2,3,2,Divorced,33,0,1,No
+562,30,Research & Development,3,1,2097,3,No,4,1,3,Married,5,1,4,No
+904,37,Sales,2,3,7642,19,Yes,2,3,2,Single,10,0,1,No
+1140,34,Research & Development,2,2,4033,2,No,3,2,3,Single,3,0,2,No
+1980,54,Research & Development,3,2,4440,10,Yes,1,3,3,Single,5,1,6,No
+1420,49,Research & Development,2,2,4284,28,No,1,3,2,Single,4,1,3,Yes
+1154,28,Research & Development,3,1,2703,6,Yes,3,3,2,Divorced,3,0,1,No
+1583,38,Sales,3,2,4198,16,No,2,4,5,Single,3,1,2,No
+55,26,Research & Development,3,1,2293,25,No,3,2,2,Single,1,0,1,Yes
+1693,26,Research & Development,3,1,2570,7,No,4,3,5,Single,7,5,1,No
+1537,31,Research & Development,3,1,4084,3,No,3,1,2,Single,7,7,1,Yes
+1516,32,Research & Development,3,3,11244,10,No,4,4,5,Single,5,0,2,No
+516,40,Sales,2,2,5715,2,No,2,3,5,Divorced,5,1,7,No
+1308,58,Research & Development,4,1,2372,23,No,3,3,3,Divorced,2,2,1,No
+468,42,Research & Development,5,4,15992,23,No,4,3,2,Single,1,0,2,No
+1467,34,Human Resources,4,1,2742,9,No,3,3,0,Married,2,2,1,Yes
+215,40,Sales,4,3,10855,4,No,4,2,2,Married,12,2,7,No
+1779,34,Sales,2,2,6029,3,No,4,3,3,Single,2,2,5,No
+1858,28,Human Resources,2,1,2706,1,No,4,3,2,Divorced,3,2,1,No
+119,40,Research & Development,4,4,13503,1,No,2,2,3,Married,22,11,1,No
+436,32,Sales,2,2,5228,8,Yes,2,3,2,Married,13,11,1,No
+664,48,Research & Development,4,4,15402,1,No,1,1,3,Married,3,0,7,No
+1362,36,Sales,3,2,4639,7,No,1,2,2,Married,15,6,2,No
+270,42,Research & Development,2,2,5265,21,No,3,3,5,Divorced,5,0,2,No
+918,58,Research & Development,1,1,2380,2,Yes,4,2,3,Divorced,1,0,9,Yes
+523,34,Sales,4,2,6538,4,No,3,3,3,Married,3,1,9,No
+1696,34,Research & Development,2,2,3986,5,No,4,4,3,Married,15,4,1,No
+1999,41,Research & Development,3,1,2782,1,No,4,3,3,Married,5,1,3,No
+1291,35,Research & Development,1,1,3506,6,Yes,3,3,3,Married,3,2,0,No
+441,30,Research & Development,2,2,5775,28,No,4,3,2,Married,10,1,1,No
+1417,26,Research & Development,3,1,3578,7,No,1,3,2,Single,7,0,0,No
+1120,29,Research & Development,4,1,2514,28,No,4,3,1,Divorced,7,1,4,No
+1085,41,Research & Development,2,1,3376,7,No,3,3,3,Married,10,0,1,No
+1873,55,Research & Development,4,1,2662,2,No,4,4,2,Married,5,0,8,No
+522,54,Research & Development,2,5,19406,5,No,1,2,4,Married,4,1,4,No
+1026,39,Research & Development,1,4,12742,1,No,4,3,3,Married,21,11,1,No
+1464,31,Research & Development,3,1,3722,2,Yes,4,1,2,Married,2,2,6,Yes
+1703,44,Research & Development,3,3,7879,2,Yes,4,3,2,Married,8,6,1,No
+967,36,Sales,1,3,10325,3,Yes,4,3,6,Married,16,3,1,Yes
+1192,29,Research & Development,1,1,3131,6,No,4,3,5,Married,10,0,1,No
+176,41,Sales,1,3,8189,9,Yes,3,3,2,Divorced,9,0,3,No
+630,52,Research & Development,2,2,5577,6,Yes,1,3,3,Divorced,10,6,3,No
+19,28,Research & Development,3,1,2028,24,Yes,3,3,4,Single,4,0,5,Yes
+1534,40,Research & Development,4,1,2018,9,No,1,1,3,Single,5,1,3,Yes
+81,59,Sales,3,3,7637,25,No,1,2,3,Single,21,7,7,No
+544,45,Research & Development,2,1,2654,10,No,4,2,3,Married,2,0,3,No
+205,53,Sales,2,2,2306,6,Yes,3,1,3,Married,7,4,2,No
+1457,46,Sales,3,3,10096,9,No,4,4,1,Divorced,7,4,4,Yes
+483,40,Research & Development,4,1,2213,10,Yes,3,3,3,Married,7,1,3,No
+1430,31,Research & Development,5,4,16422,8,No,2,4,3,Single,3,1,3,No
+404,42,Sales,3,4,13525,26,No,2,4,2,Married,20,4,5,No
+1233,60,Sales,4,2,5220,7,Yes,4,3,3,Divorced,11,1,0,No
+453,40,Sales,2,2,7457,1,Yes,4,2,2,Married,4,0,2,No
+201,19,Research & Development,1,1,1483,3,No,2,3,3,Single,1,0,1,No
+560,26,Research & Development,3,1,2886,23,No,4,1,3,Divorced,3,0,1,No
+972,45,Research & Development,2,2,4447,4,No,2,2,5,Married,9,0,1,No
+716,50,Research & Development,1,1,3221,28,Yes,3,3,3,Married,20,3,1,No
+1487,29,Sales,3,2,5765,13,No,2,1,4,Single,5,0,5,Yes
+412,28,Research & Development,2,2,5661,16,No,1,3,2,Single,8,0,0,No
+1180,40,Research & Development,2,2,4422,26,Yes,4,1,3,Married,1,0,3,No
+951,32,Research & Development,3,1,2332,1,No,2,3,3,Married,3,0,6,No
+1048,59,Sales,2,3,11904,1,Yes,4,1,1,Married,6,0,3,No
+1966,32,Research & Development,4,2,9679,5,No,4,3,1,Single,1,0,8,No
+1066,40,Sales,3,2,8396,26,No,1,2,3,Married,7,7,1,No
+1771,33,Research & Development,3,2,3055,4,No,2,2,2,Divorced,9,1,5,No
+592,36,Sales,4,3,9980,10,No,4,2,3,Single,10,9,1,No
+1193,19,Research & Development,2,1,2552,9,No,1,3,4,Single,1,0,1,No
+1640,37,Research & Development,3,1,3936,10,No,2,1,2,Married,8,7,1,No
+1307,39,Research & Development,4,4,17123,13,Yes,2,3,4,Divorced,19,15,6,No
+428,33,Research & Development,4,3,11878,5,No,2,3,2,Married,10,8,6,No
+1428,30,Sales,4,2,4779,7,No,1,3,3,Divorced,3,0,7,No
+1433,31,Research & Development,3,1,1261,8,No,2,4,3,Single,1,0,1,Yes
+1068,26,Research & Development,1,1,2007,1,No,3,3,5,Divorced,5,1,1,No
+2051,40,Research & Development,4,1,2001,2,No,3,3,2,Married,5,0,2,No
+1651,36,Research & Development,4,3,8008,5,No,1,3,6,Married,3,0,4,No
+1240,25,Sales,4,2,4950,10,No,4,3,4,Single,4,1,0,No
+52,33,Sales,3,2,5376,1,No,1,3,3,Married,5,1,2,No
+1666,43,Research & Development,2,4,17603,15,No,3,3,3,Married,14,6,1,No
+1166,40,Research & Development,4,3,13499,9,No,3,2,3,Single,18,2,9,No
+1612,45,Sales,3,2,4385,26,No,1,3,2,Married,10,4,1,No
+631,32,Sales,4,2,4707,11,No,3,3,2,Married,4,1,8,Yes
+1497,29,Sales,3,2,8620,19,No,3,3,3,Divorced,10,0,1,No
+1972,38,Human Resources,4,1,2991,1,Yes,2,3,2,Married,6,1,0,No
+1219,24,Research & Development,2,1,2210,17,No,2,1,3,Married,1,0,1,Yes
+142,25,Sales,3,2,5744,5,Yes,3,3,1,Single,6,0,1,Yes
+1763,30,Research & Development,3,2,5294,16,No,3,3,3,Married,7,1,3,No
+2008,35,Research & Development,4,2,5098,9,No,3,3,5,Single,10,0,1,No
+842,55,Sales,1,2,5160,2,No,4,2,3,Single,9,7,4,Yes
+74,35,Sales,5,3,9069,18,No,1,2,3,Married,9,1,1,No
+485,33,Sales,3,1,2851,5,Yes,3,3,2,Single,1,0,1,Yes
+1515,33,Research & Development,5,2,6388,8,Yes,3,3,6,Single,0,0,2,No
+1639,35,Sales,3,3,10306,10,No,1,3,3,Married,13,6,9,Yes
+1046,32,Research & Development,4,1,4025,29,No,3,3,2,Single,8,7,9,No
+940,58,Research & Development,3,3,10552,5,Yes,2,3,3,Divorced,6,0,2,No
+555,34,Sales,2,1,2351,6,No,3,2,3,Divorced,2,1,0,Yes
+887,49,Research & Development,3,1,3580,1,No,1,3,2,Married,4,0,2,No
+1005,50,Research & Development,3,4,13973,24,Yes,3,3,2,Married,12,1,3,No
+456,30,Sales,3,2,6118,5,No,3,3,2,Divorced,10,1,1,No
+551,42,Research & Development,4,2,4523,28,No,4,4,4,Married,6,0,0,No
+1775,53,Research & Development,4,4,12965,1,Yes,3,2,2,Married,3,0,4,No
+1544,29,Research & Development,1,2,9715,8,No,1,3,3,Married,7,0,3,No
+1259,27,Research & Development,2,1,2517,4,No,3,3,2,Divorced,5,0,1,No
+1962,35,Sales,4,2,5204,7,Yes,4,3,2,Married,10,0,1,No
+566,19,Human Resources,2,1,2564,2,No,4,4,3,Single,1,0,1,Yes
+1092,40,Research & Development,4,3,10322,20,No,4,3,6,Married,11,11,4,No
+1137,35,Sales,2,2,4968,11,No,4,3,3,Divorced,5,0,1,No
+103,46,Human Resources,2,2,5021,5,Yes,2,3,2,Divorced,4,0,8,No
+547,42,Research & Development,2,2,4556,29,No,3,3,3,Divorced,5,0,2,No
+1635,45,Research & Development,2,2,5770,2,No,4,3,3,Divorced,10,3,1,No
+1752,29,Sales,3,1,2760,9,No,2,3,3,Single,2,2,1,Yes
+1431,34,Research & Development,4,1,2996,1,No,1,3,2,Divorced,4,1,5,No
+431,49,Research & Development,2,4,13964,1,Yes,3,3,2,Single,7,0,7,No
+507,24,Sales,4,2,4260,10,Yes,3,4,2,Divorced,5,0,1,No
+593,22,Research & Development,1,1,3894,4,No,3,3,3,Single,2,1,5,Yes
+1482,30,Research & Development,3,1,1274,7,No,3,2,2,Divorced,1,0,1,No
+1225,44,Research & Development,4,2,4541,29,No,4,3,3,Single,20,13,1,No
+11,30,Research & Development,1,1,2693,24,No,3,3,2,Divorced,1,0,1,No
+56,27,Sales,3,3,8726,8,No,3,3,0,Single,9,1,1,No
+1179,30,Sales,3,2,6578,10,No,3,3,3,Married,10,1,1,No
+1981,24,Research & Development,2,2,4617,1,No,3,2,2,Single,4,1,1,No
+2009,33,Research & Development,2,2,4878,15,Yes,4,3,6,Married,9,8,0,No
+430,43,Research & Development,4,1,2455,10,No,4,3,5,Single,8,1,0,No
+808,34,Sales,2,2,6500,8,No,1,3,1,Married,3,1,5,No
+62,46,Sales,4,2,5772,5,Yes,4,3,4,Single,9,0,4,No
+141,50,Research & Development,3,5,18172,1,Yes,2,2,1,Married,8,0,3,No
+970,37,Sales,4,3,10609,1,No,3,1,2,Married,14,11,5,Yes
+388,29,Sales,2,2,4554,2,No,4,2,3,Single,10,0,1,No
+1481,44,Sales,5,2,4768,1,No,3,2,4,Married,1,0,7,No
+1475,44,Research & Development,3,1,3420,20,No,2,2,3,Single,5,1,1,No
+704,35,Research & Development,3,1,1281,3,No,3,3,3,Married,1,0,1,No
+1245,54,Research & Development,4,3,10502,1,No,3,1,2,Divorced,5,1,7,No
+473,48,Sales,1,3,12504,29,No,3,1,3,Married,0,0,3,No
+1011,31,Research & Development,1,2,4148,1,No,1,3,1,Married,4,0,1,No
+1555,32,Research & Development,2,2,5878,5,No,2,3,2,Married,7,2,3,No
+387,42,Sales,1,2,4907,1,No,3,3,3,Married,20,11,1,No
+1160,31,Research & Development,3,1,2610,15,No,3,2,5,Married,2,2,1,Yes
+1042,36,Research & Development,4,1,2743,16,No,1,3,1,Single,17,15,1,Yes
+2014,39,Research & Development,1,2,4108,24,No,4,3,2,Single,7,1,7,No
+1522,29,Research & Development,4,1,2362,1,No,1,1,2,Single,9,0,6,Yes
+2060,26,Sales,3,1,2966,5,No,3,3,2,Single,4,0,0,No
+502,34,Sales,3,2,5304,19,Yes,4,2,3,Single,5,0,8,Yes
+1863,46,Sales,3,4,13225,3,No,1,3,5,Divorced,19,2,2,No
+1760,38,Research & Development,2,1,2468,2,No,2,2,4,Married,6,0,4,No
+1424,55,Research & Development,4,4,14732,1,No,4,4,4,Divorced,7,0,2,No
+985,39,Sales,5,3,7880,2,No,3,3,3,Single,8,0,0,No
+615,40,Sales,3,3,10932,28,No,1,3,2,Divorced,1,0,3,No
+216,34,Sales,4,1,2231,2,No,3,3,3,Married,4,1,6,No
+565,29,Research & Development,5,1,2546,25,No,2,4,2,Married,2,1,5,Yes
+2032,56,Research & Development,2,1,2339,7,No,3,1,4,Married,10,9,8,Yes
+2013,32,Sales,4,1,2269,1,No,2,3,2,Married,2,2,0,No
+1689,53,Research & Development,4,3,7005,24,No,4,3,2,Married,4,1,3,No
+811,23,Research & Development,3,1,1601,6,Yes,1,3,2,Married,0,0,1,Yes
+1243,35,Sales,2,3,10377,8,Yes,4,2,6,Married,13,4,4,No
+1022,48,Research & Development,3,2,4240,6,No,3,3,0,Single,2,2,2,No
+1037,26,Sales,2,2,4969,29,No,1,3,6,Single,2,2,8,Yes
+88,35,Research & Development,3,1,2194,1,No,1,2,2,Married,3,1,4,No
+2049,35,Research & Development,4,2,5689,18,Yes,3,4,2,Married,10,0,1,No
+662,38,Research & Development,1,1,2619,1,No,1,2,3,Single,0,0,3,No
+597,55,Sales,5,4,16835,18,No,2,3,2,Single,10,7,3,No
+656,37,Sales,3,2,9602,2,Yes,3,2,3,Married,3,1,4,No
+1876,30,Sales,3,1,1081,9,No,4,2,3,Single,1,0,1,Yes
+851,51,Sales,4,4,16307,26,No,3,2,2,Married,20,4,2,No
+442,31,Research & Development,2,3,8943,7,No,3,3,2,Married,10,8,1,No
+568,57,Sales,3,4,14118,29,No,4,2,3,Divorced,1,0,3,No
+679,32,Research & Development,4,2,6322,9,Yes,4,2,2,Married,6,0,1,No
+1158,41,Research & Development,4,1,4766,12,Yes,4,3,4,Married,1,0,3,No
+556,38,Research & Development,2,1,1702,2,Yes,4,3,3,Married,1,0,1,No
+1648,27,Research & Development,3,1,2580,2,No,4,2,0,Single,4,1,2,No
+626,37,Sales,4,3,8834,9,No,2,3,6,Divorced,9,7,1,No
+68,44,Sales,5,2,5454,1,Yes,1,2,2,Divorced,4,1,5,No
+20,29,Research & Development,4,3,9980,21,No,1,3,1,Divorced,10,8,1,No
+100,35,Sales,4,2,4312,1,No,1,3,2,Single,15,2,0,No
+1729,30,Research & Development,1,1,2862,16,No,4,2,2,Married,10,0,1,No
+1638,38,Research & Development,2,3,7756,2,Yes,3,4,6,Married,5,0,3,No
+1163,34,Sales,1,2,5714,9,No,3,2,3,Married,6,1,1,No
+1029,42,Sales,2,5,18303,5,No,3,4,3,Married,1,0,6,No
+1363,48,Research & Development,3,3,7898,4,No,4,3,2,Single,10,0,1,No
+721,39,Research & Development,4,2,4553,2,No,3,3,4,Single,20,11,1,No
+275,49,Research & Development,4,2,6804,18,Yes,4,3,0,Divorced,7,1,1,No
+298,41,Sales,3,3,13591,6,Yes,4,3,3,Single,1,0,3,No
+184,30,Human Resources,3,2,6347,9,Yes,4,1,2,Married,11,4,0,No
+1340,40,Research & Development,2,1,3544,16,No,3,3,0,Divorced,4,0,9,No
+1427,31,Sales,4,1,1359,1,No,3,3,3,Single,1,0,1,Yes
+665,44,Human Resources,4,2,5985,1,No,3,4,1,Single,2,0,4,No
+912,29,Research & Development,1,1,2532,7,No,4,3,5,Divorced,4,0,6,No
+1997,38,Research & Development,4,2,5321,6,No,3,3,1,Married,8,7,2,No
+1349,41,Sales,3,2,4103,1,No,1,3,2,Divorced,9,1,0,No
+855,33,Sales,3,2,4037,1,No,1,3,5,Divorced,9,0,1,No
+1608,44,Research & Development,3,5,19049,7,Yes,4,2,4,Divorced,22,1,0,No
+742,36,Research & Development,3,3,11713,8,No,1,3,2,Married,8,0,9,No
+786,34,Sales,3,2,6274,2,No,4,3,5,Single,6,1,1,No
+38,46,Sales,4,5,18947,2,No,1,2,2,Single,2,2,3,No
+1206,44,Research & Development,3,1,2290,17,No,3,3,3,Single,0,0,2,No
+1630,35,Research & Development,4,2,4148,8,No,3,3,5,Married,14,2,1,No
+816,29,Research & Development,2,1,2319,1,Yes,1,3,1,Married,1,0,1,Yes
+724,38,Research & Development,4,2,7625,1,No,4,2,4,Single,9,1,0,No
+250,53,Research & Development,2,2,4450,13,No,1,3,3,Divorced,4,1,1,No
+385,50,Research & Development,1,5,19144,4,No,2,2,4,Divorced,10,1,3,No
+900,37,Sales,2,1,2973,21,No,4,3,3,Married,5,0,5,No
+1809,37,Research & Development,4,2,4213,10,No,1,1,4,Single,10,0,1,Yes
+393,38,Research & Development,4,2,5745,23,No,4,3,2,Divorced,2,1,9,No
+1506,28,Research & Development,3,1,1563,1,No,3,1,2,Divorced,1,0,1,No
+1096,55,Research & Development,1,3,10976,2,No,2,3,4,Married,3,1,3,No
+1088,38,Research & Development,1,3,8823,17,No,3,2,4,Married,19,1,0,No
+1277,45,Sales,3,5,18824,2,Yes,2,3,2,Single,24,1,2,Yes
+1842,31,Human Resources,5,1,2956,18,No,1,3,4,Married,1,0,0,Yes
+46,43,Research & Development,2,1,2645,2,No,3,2,3,Divorced,5,1,1,No
+1892,40,Research & Development,4,4,16823,1,No,1,3,3,Divorced,19,11,2,No
+533,30,Sales,3,2,6577,12,No,3,3,6,Single,5,4,0,No
+1387,28,Sales,3,2,4724,26,No,1,3,0,Married,5,0,1,No
+1624,18,Sales,2,1,1569,3,Yes,4,4,2,Single,0,0,1,Yes
+364,28,Research & Development,4,1,3485,2,No,3,1,5,Single,0,0,2,Yes
+445,39,Sales,2,2,5238,3,Yes,3,2,3,Married,1,0,4,Yes
+1653,25,Research & Development,1,2,5206,2,No,3,3,6,Divorced,7,0,1,No
+1560,33,Sales,4,2,6392,8,No,1,1,6,Married,2,2,2,No
+1933,28,Sales,2,2,9854,13,Yes,3,3,0,Single,2,2,3,Yes
+573,60,Sales,3,3,10266,28,No,1,4,5,Married,18,13,4,No
+1167,42,Sales,3,4,13758,12,Yes,1,2,2,Single,21,13,0,Yes
+757,34,Research & Development,2,2,6142,8,No,3,3,2,Single,5,4,3,No
+903,47,Sales,2,2,4537,2,Yes,4,3,2,Married,7,7,0,No
+762,56,Research & Development,3,4,11103,9,No,4,2,1,Married,10,1,7,No
+1764,32,Research & Development,4,1,2718,5,No,2,3,3,Single,7,0,2,No
+1256,49,Research & Development,2,5,18711,4,No,3,4,2,Married,1,0,2,No
+403,37,Research & Development,3,1,2326,9,Yes,4,2,3,Married,4,1,1,No
+488,41,Sales,3,2,9355,4,No,2,3,5,Single,8,7,1,Yes
+486,37,Research & Development,3,1,3452,10,No,1,3,3,Married,5,0,6,No
+1507,28,Sales,3,2,4898,7,No,1,3,5,Single,4,1,0,No
+1870,27,Research & Development,3,1,4774,15,No,1,2,2,Married,7,7,0,No
+579,34,Research & Development,4,1,2768,2,No,3,3,3,Divorced,7,5,3,No
+1196,37,Research & Development,3,2,6474,1,No,4,2,2,Married,14,3,1,No
+91,59,Sales,1,2,5473,1,No,3,2,2,Single,4,1,7,No
+76,31,Research & Development,4,2,5915,7,No,4,2,3,Divorced,7,1,3,No
+95,31,Research & Development,4,1,2501,1,No,2,3,4,Single,1,1,1,No
+397,36,Research & Development,3,2,4485,3,No,2,3,2,Single,8,7,4,No
+1647,27,Research & Development,3,1,3517,8,No,3,3,0,Married,3,0,7,No
+1128,40,Research & Development,3,5,19626,14,No,3,4,2,Single,20,4,1,No
+350,25,Research & Development,3,2,4898,1,No,3,3,3,Married,4,1,0,No
+599,41,Sales,2,2,6230,10,No,4,3,3,Single,14,1,7,No
+2044,50,Sales,4,2,6728,1,No,3,3,3,Divorced,6,0,7,Yes
+632,24,Sales,3,1,2400,24,No,4,3,3,Married,2,2,0,No
+1268,33,Sales,5,3,8380,10,Yes,3,3,3,Divorced,9,0,0,No
+749,29,Sales,3,1,2642,10,No,3,3,6,Single,1,0,1,No
+894,42,Research & Development,3,2,5231,3,Yes,4,2,1,Married,5,1,2,No
+477,42,Research & Development,4,2,6781,2,No,4,3,6,Single,1,0,3,No
+1044,33,Sales,1,1,2342,8,No,4,2,2,Single,2,2,0,No
+1269,19,Research & Development,3,1,2994,25,Yes,4,3,2,Single,1,0,1,No
+72,26,Sales,3,2,4157,23,Yes,4,2,2,Married,2,0,7,No
+805,35,Sales,4,1,2572,8,No,4,2,1,Married,3,0,1,No
+376,47,Research & Development,4,3,11849,29,Yes,2,2,2,Married,10,9,1,Yes
+159,30,Research & Development,3,1,2613,23,No,3,2,2,Divorced,10,0,1,No
+1601,35,Research & Development,2,1,2690,7,No,4,2,5,Married,1,0,1,No
+859,32,Sales,4,2,4403,13,No,4,2,3,Divorced,5,0,2,No
+1447,34,Research & Development,3,1,3294,1,No,2,2,2,Married,5,0,5,No
+787,55,Research & Development,3,5,19859,2,Yes,1,3,2,Married,5,1,5,Yes
+905,50,Research & Development,4,4,17924,2,No,1,3,3,Divorced,31,14,1,No
+501,36,Research & Development,3,1,2543,2,No,3,3,3,Married,2,2,4,No
+1606,50,Research & Development,5,4,11245,20,Yes,3,3,3,Married,30,12,2,No
+1175,28,Research & Development,1,1,2515,12,Yes,4,2,4,Married,1,0,1,Yes
+367,31,Research & Development,3,2,5582,23,No,4,3,2,Married,9,7,0,No
+1425,36,Sales,4,2,9278,3,Yes,2,3,3,Single,5,0,3,No
+733,27,Research & Development,2,3,8793,10,No,1,2,4,Divorced,9,1,1,No
+330,32,Sales,2,1,3931,4,No,2,3,5,Married,4,1,2,No
+854,25,Research & Development,1,1,3424,2,No,1,2,3,Single,4,0,7,No
+558,40,Sales,4,5,18041,2,No,3,3,2,Married,20,1,0,No
+1655,49,Research & Development,4,4,16413,22,No,2,3,2,Married,4,1,3,No
+692,33,Research & Development,3,2,7725,6,No,4,1,2,Divorced,13,4,3,No
+134,32,Research & Development,1,1,2956,1,No,1,3,2,Single,1,0,1,No
+1556,36,Sales,4,1,2644,2,Yes,4,2,3,Single,3,1,3,No
+1367,51,Research & Development,2,4,13142,11,No,2,2,1,Single,5,0,3,No
+648,30,Sales,4,1,2033,12,No,1,4,2,Married,1,0,1,Yes
+1665,54,Research & Development,5,4,17426,22,No,3,3,6,Married,10,4,3,No
+1833,31,Sales,4,3,9637,7,No,1,3,3,Married,3,2,2,No
+1028,35,Research & Development,3,1,3917,10,No,4,2,4,Divorced,3,1,1,No
+1856,47,Research & Development,4,1,2105,9,No,3,3,2,Single,2,2,4,No
+996,45,Research & Development,4,1,2270,1,No,4,3,2,Divorced,5,0,3,No
+844,27,Research & Development,1,3,12808,5,Yes,4,3,3,Divorced,9,0,1,No
+1827,47,Research & Development,3,3,10333,4,Yes,2,3,4,Divorced,22,14,8,No
+1501,55,Research & Development,4,2,4035,4,Yes,3,3,2,Married,3,1,0,No
+698,54,Human Resources,4,3,10725,19,No,2,4,1,Married,9,7,2,No
+462,31,Research & Development,4,3,7143,7,Yes,4,2,2,Single,11,4,1,No
+625,41,Sales,5,4,16595,2,No,1,3,2,Married,18,11,7,No
+1590,29,Research & Development,1,2,8853,2,No,4,4,0,Divorced,6,1,1,No
+1588,39,Sales,3,3,8237,6,No,3,3,3,Married,7,7,2,No
+417,39,Research & Development,3,3,9613,1,No,4,2,5,Divorced,18,3,0,No
+895,31,Research & Development,4,1,2356,11,Yes,4,3,2,Married,6,0,3,No
+586,35,Research & Development,3,3,7632,16,Yes,3,3,2,Married,8,0,4,No
+1725,24,Research & Development,1,1,3907,29,No,1,4,2,Divorced,6,1,1,No
+274,27,Research & Development,1,2,4298,1,No,1,3,1,Married,2,2,5,No
+1718,26,Research & Development,4,1,2305,17,No,3,4,3,Married,3,0,1,No
+661,43,Research & Development,4,4,16627,6,Yes,4,2,3,Divorced,1,0,4,No
+1244,27,Research & Development,3,1,2235,14,Yes,1,2,3,Married,9,6,1,No
+2061,36,Research & Development,2,2,2571,23,No,4,3,3,Married,5,0,4,No
+1967,31,Sales,4,2,5617,26,Yes,4,3,4,Married,10,0,1,Yes
+815,50,Research & Development,3,4,17639,2,No,3,3,3,Married,4,0,5,No
+160,33,Sales,2,2,6146,22,No,2,4,2,Married,7,0,0,No
+1133,36,Research & Development,4,2,7779,18,No,4,3,0,Single,11,0,2,No
+829,36,Human Resources,3,1,2143,13,No,2,3,2,Married,5,0,4,No
+208,29,Research & Development,1,2,4319,1,No,3,3,1,Married,10,0,1,No
+177,26,Human Resources,1,1,2942,25,No,3,3,3,Married,8,5,1,No
+262,43,Research & Development,3,1,2089,7,No,4,4,3,Divorced,5,2,4,No
+666,34,Sales,3,1,2579,14,Yes,3,3,3,Divorced,8,0,1,No
+1731,47,Sales,4,2,4978,2,No,2,1,3,Married,1,0,7,No
+372,45,Research & Development,2,4,13496,20,Yes,4,3,2,Married,20,4,0,No
+1443,47,Research & Development,4,4,17169,2,No,3,4,2,Married,20,5,3,No
+1862,32,Sales,4,2,9907,2,Yes,2,2,3,Single,2,2,7,Yes
+1472,53,Research & Development,3,4,16598,2,No,2,2,2,Single,9,8,4,No
+1281,34,Sales,3,2,4538,2,Yes,1,3,3,Single,3,0,0,No
+1322,39,Research & Development,2,2,4534,18,No,3,3,6,Single,8,1,0,No
+129,28,Sales,3,2,4221,4,No,3,4,3,Married,5,0,1,No
+1900,48,Research & Development,3,4,17174,22,No,4,3,3,Divorced,22,4,3,No
+474,37,Research & Development,3,2,5974,6,Yes,1,3,2,Divorced,7,6,4,No
+926,22,Research & Development,1,2,4171,3,Yes,3,4,3,Married,3,0,0,Yes
+575,46,Research & Development,3,4,17861,2,No,3,1,2,Married,3,0,6,No
+1727,46,Research & Development,4,2,5562,13,No,2,3,3,Single,10,0,6,No
+728,47,Sales,4,2,4960,14,No,1,3,2,Single,7,1,2,No
+1746,24,Human Resources,3,1,2145,10,No,4,3,2,Married,2,2,0,No
+1911,42,Research & Development,3,3,13348,6,No,1,4,3,Married,13,5,9,No
+1496,44,Research & Development,1,3,10209,2,Yes,3,2,2,Single,2,2,5,No
+2020,44,Research & Development,3,1,2436,1,Yes,4,3,2,Single,4,1,6,No
+1422,54,Research & Development,3,4,17328,1,No,4,2,3,Single,20,12,6,No
+1744,45,Human Resources,3,3,9756,4,No,3,4,2,Married,5,0,4,No
+850,27,Research & Development,3,1,1706,3,No,4,2,6,Married,0,0,1,No
+514,30,Research & Development,3,1,2285,4,Yes,4,3,4,Single,1,0,9,Yes
+1001,27,Research & Development,4,1,2811,16,No,2,3,2,Married,2,2,9,No
+1249,29,Research & Development,3,1,3760,1,No,4,3,5,Divorced,3,1,1,No
+848,26,Research & Development,2,1,2366,5,Yes,3,3,2,Married,8,1,1,Yes
+1664,36,Research & Development,2,2,6842,3,No,1,3,3,Divorced,5,0,6,No
+455,29,Research & Development,5,1,3983,9,No,4,3,2,Single,3,2,0,No
+819,33,Sales,3,2,5324,16,No,1,3,3,Single,3,0,5,Yes
+1013,54,Research & Development,3,3,10739,17,No,3,3,2,Married,10,0,8,No
+650,31,Sales,4,2,4233,13,No,1,1,2,Divorced,3,1,2,Yes
+335,40,Research & Development,2,2,3319,24,No,4,3,3,Divorced,9,4,1,No
+1625,47,Human Resources,4,5,19658,26,No,3,3,2,Married,5,1,3,No
+1745,30,Research & Development,4,1,4968,2,No,1,3,2,Single,9,0,0,No
+16,31,Research & Development,1,1,2911,26,No,3,2,1,Divorced,5,4,1,No
+79,38,Research & Development,5,2,2406,29,No,4,3,2,Single,10,9,1,No
+464,35,Research & Development,4,3,8095,5,No,2,3,5,Single,16,0,0,No
+1373,56,Research & Development,3,4,13402,23,Yes,2,3,0,Married,19,15,4,No
+311,37,Sales,4,1,2793,4,No,4,3,2,Divorced,9,5,4,No
+60,34,Sales,4,2,4568,23,No,3,3,2,Single,9,8,0,No
+927,41,Research & Development,4,1,2778,2,Yes,4,2,1,Divorced,7,1,4,Yes
+2012,40,Research & Development,4,1,2406,1,No,4,2,3,Married,1,0,8,No
+997,50,Research & Development,2,4,17399,1,No,4,2,1,Divorced,5,1,9,No
+1397,39,Research & Development,2,3,10920,25,No,3,3,2,Married,6,0,3,No
+1131,21,Research & Development,1,1,2070,1,Yes,2,4,6,Single,2,2,1,No
+1805,38,Human Resources,3,1,2592,2,No,2,3,3,Divorced,11,3,5,No
+1800,39,Research & Development,1,3,13464,10,No,3,3,3,Single,4,2,7,No
+1915,34,Sales,1,2,8103,3,Yes,4,2,3,Married,4,0,3,No
+1310,39,Research & Development,3,1,3904,23,No,1,3,2,Single,5,0,0,Yes
+1939,32,Research & Development,2,1,2432,5,Yes,3,3,2,Single,4,0,3,Yes
+242,33,Research & Development,3,1,2500,2,No,4,4,2,Single,3,0,0,No
+709,38,Sales,4,2,4028,7,No,4,3,2,Single,7,0,0,No
+1465,45,Research & Development,3,3,9380,29,Yes,4,4,4,Married,3,1,4,No
+1633,39,Research & Development,3,2,5042,4,No,3,1,2,Single,9,3,0,No
+241,56,Research & Development,3,1,4257,8,Yes,1,3,3,Divorced,2,2,4,No
+550,46,Research & Development,3,2,4810,18,No,3,2,5,Divorced,10,0,2,No
+73,33,Research & Development,2,3,13458,1,Yes,4,3,1,Single,15,8,1,No
+981,53,Sales,2,4,14852,2,No,3,4,3,Divorced,17,15,6,No
+548,30,Research & Development,3,2,6091,2,No,4,3,2,Single,5,0,2,No
+447,47,Research & Development,5,5,18300,5,No,3,3,2,Married,3,1,4,No
+707,25,Sales,3,2,4851,8,No,2,3,4,Married,3,1,0,No
+1604,28,Research & Development,3,1,2408,24,Yes,2,3,3,Married,1,0,1,Yes
+261,35,Research & Development,2,2,5916,23,Yes,3,3,1,Married,1,0,3,Yes
+171,43,Research & Development,3,1,4739,28,No,3,3,2,Single,3,1,4,No
+451,43,Research & Development,3,3,9985,7,No,1,2,1,Married,1,0,8,No
+1821,46,Research & Development,2,2,8926,21,No,2,4,2,Married,9,3,4,Yes
+284,22,Research & Development,3,1,2328,5,Yes,2,2,2,Divorced,4,2,1,No
+1171,42,Sales,4,2,5155,4,No,1,4,3,Single,6,1,7,No
+1658,34,Research & Development,3,2,5433,3,No,2,3,2,Divorced,11,7,1,No
+945,48,Research & Development,4,1,2259,20,No,3,2,2,Married,0,0,4,No
+1597,34,Research & Development,4,2,5063,10,No,3,2,3,Married,8,7,1,No
+106,55,Sales,2,3,10239,1,No,4,3,4,Married,1,1,3,No
+1993,47,Research & Development,3,3,8633,25,No,3,3,3,Single,17,12,2,No
+791,52,Research & Development,4,1,4258,19,No,4,3,3,Married,4,1,0,No
+1680,20,Sales,1,1,2728,9,No,1,3,3,Single,2,0,1,No
+942,35,Research & Development,1,2,4014,21,Yes,4,1,2,Married,10,0,1,No
+40,44,Research & Development,4,2,6465,10,Yes,4,4,5,Married,4,1,2,No
+705,23,Research & Development,3,1,2819,4,No,1,4,3,Married,3,0,2,No
+2015,38,Research & Development,3,3,13206,10,No,3,3,3,Married,18,1,3,No
+1460,45,Research & Development,3,3,10851,20,Yes,1,3,2,Divorced,7,0,2,No
+1734,32,Sales,2,2,6735,1,No,2,3,2,Single,0,0,6,Yes
+492,40,Sales,2,2,6380,22,Yes,3,3,6,Married,6,1,2,Yes
+1218,35,Sales,4,2,8966,17,Yes,1,3,2,Married,7,1,3,No
+769,53,Research & Development,3,2,2450,6,No,4,3,4,Single,2,2,2,No
+1304,32,Sales,3,2,6209,8,No,4,4,4,Married,10,0,1,No
+2035,34,Sales,3,2,6712,28,No,3,3,2,Married,8,1,1,No
+233,27,Research & Development,3,1,3058,17,Yes,2,2,3,Married,5,1,0,No
+1480,42,Research & Development,2,1,3673,9,No,4,3,3,Single,12,5,1,No
+1927,28,Sales,2,2,6834,1,Yes,4,3,2,Married,7,0,1,No
+206,45,Research & Development,3,2,2348,9,No,2,1,2,Divorced,17,0,8,No
+1802,40,Research & Development,2,1,3377,2,No,1,2,5,Married,4,0,4,No
+1409,52,Research & Development,4,1,2950,8,No,1,1,2,Married,5,0,9,No
+1368,18,Research & Development,3,1,1611,1,No,4,4,5,Single,0,0,1,No
+1369,35,Research & Development,3,2,5363,1,No,4,3,0,Married,9,0,0,No
+1228,46,Research & Development,4,2,7379,2,No,4,2,3,Divorced,6,1,2,No
+351,42,Research & Development,3,1,2593,2,Yes,1,3,4,Divorced,9,7,0,No
+847,34,Human Resources,2,1,3737,3,No,4,1,1,Married,3,0,0,No
+1595,42,Research & Development,2,5,19613,9,No,4,3,2,Single,1,0,8,No
+897,53,Sales,3,4,11836,8,No,4,3,3,Married,2,2,5,No
+228,30,Sales,3,3,9419,5,No,4,3,2,Married,10,7,2,No
+578,54,Research & Development,4,2,3780,8,No,3,3,3,Single,1,0,7,No
+98,31,Research & Development,4,2,4424,8,No,4,3,2,Single,11,1,1,No
+1883,29,Research & Development,3,1,2062,7,No,1,3,2,Single,3,1,3,No
+2057,31,Research & Development,3,2,9936,5,No,1,3,2,Single,9,1,0,No
+1251,31,Research & Development,2,2,6833,11,Yes,1,2,2,Married,6,0,1,No
+1970,33,Research & Development,2,2,5968,7,No,3,3,2,Divorced,9,2,1,No
+960,20,Research & Development,3,1,2973,4,No,1,3,2,Single,1,0,1,Yes
+638,49,Research & Development,4,5,19502,18,Yes,3,3,5,Divorced,31,0,1,No
+499,49,Research & Development,3,3,10965,7,No,3,3,2,Single,5,0,8,No
+1034,55,Research & Development,4,2,6385,18,Yes,2,3,3,Married,8,6,3,No
+150,24,Research & Development,1,1,2774,18,No,3,3,2,Married,5,1,0,No
+1360,58,Research & Development,4,3,10008,7,Yes,1,2,0,Married,10,5,7,Yes
+1099,33,Research & Development,3,3,7119,5,No,4,3,2,Divorced,3,1,4,No
+1440,37,Research & Development,2,1,3500,5,No,3,1,2,Single,6,1,0,No
+267,37,Research & Development,3,1,3564,21,Yes,1,2,3,Married,8,1,1,No
+1445,24,Sales,1,2,4162,4,Yes,3,3,3,Married,5,0,1,No
+422,58,Research & Development,4,2,5660,1,Yes,3,3,2,Divorced,5,1,2,No
+33,32,Research & Development,1,1,3919,16,Yes,1,3,5,Single,10,6,1,Yes
+1077,20,Sales,3,1,2323,9,Yes,4,3,3,Single,2,0,1,Yes
+158,43,Sales,2,4,16959,26,Yes,4,4,3,Married,25,4,1,No
+1924,33,Sales,4,2,5487,10,No,3,2,2,Single,10,0,1,No
+1758,33,Sales,3,3,8564,16,Yes,1,2,2,Single,0,0,2,Yes
+420,32,Sales,3,2,5484,7,No,3,2,3,Married,13,4,1,No
+1520,54,Research & Development,4,4,16032,11,No,4,3,2,Divorced,14,1,3,No
+530,31,Research & Development,2,1,2218,1,No,1,3,3,Married,4,3,1,No
+1379,31,Sales,3,1,2785,2,No,4,4,3,Single,1,0,7,Yes
+1542,42,Research & Development,3,1,4841,2,No,2,3,3,Married,1,0,4,No
+1943,42,Sales,4,2,5087,12,Yes,4,3,4,Divorced,0,0,3,No
+84,55,Research & Development,3,4,14756,8,Yes,3,3,2,Divorced,5,0,2,No
+1502,33,Research & Development,4,1,3838,4,No,2,3,5,Married,5,0,8,No
+1004,30,Research & Development,3,1,2132,22,Yes,3,3,2,Married,5,0,4,Yes
+532,56,Sales,3,4,13212,6,No,1,2,0,Married,7,7,9,No
+1035,41,Research & Development,1,5,19973,7,No,3,3,3,Divorced,21,5,1,No
+183,25,Sales,3,2,8639,28,No,3,3,3,Married,2,2,2,No
+1453,31,Sales,2,3,10793,8,No,4,3,5,Divorced,13,9,1,No
+1694,55,Research & Development,3,1,3537,22,No,2,3,1,Divorced,4,1,5,No
+785,47,Sales,2,2,6397,27,Yes,3,3,2,Single,5,1,4,Yes
+329,52,Sales,4,5,19068,2,Yes,3,4,2,Single,33,15,1,No
+1319,52,Sales,3,3,8446,5,Yes,2,2,2,Single,8,7,9,Yes
+305,33,Research & Development,4,1,2622,4,No,2,3,3,Married,3,1,6,No
+497,27,Research & Development,2,1,3816,1,No,2,3,2,Divorced,5,0,1,No
+1529,35,Research & Development,3,3,8606,16,No,2,1,3,Single,11,3,1,No
+167,19,Sales,1,1,1675,22,Yes,3,2,2,Single,0,0,1,Yes
+2025,36,Research & Development,2,2,5131,4,No,2,3,3,Divorced,4,0,7,No
+1546,45,Research & Development,3,1,2132,28,No,4,3,3,Married,5,0,4,No
+147,34,Research & Development,3,2,6074,7,Yes,3,3,3,Single,9,0,1,Yes
+1954,29,Research & Development,3,2,5373,1,No,1,2,5,Married,5,0,0,No
+797,34,Research & Development,4,1,3280,1,No,4,3,2,Single,4,1,2,No
+1815,41,Sales,1,3,10447,4,Yes,3,4,3,Divorced,22,13,0,No
+1721,31,Research & Development,4,1,3477,2,No,3,4,2,Married,5,0,1,No
+1025,41,Research & Development,2,2,5003,7,No,3,3,6,Single,2,2,6,No
+1661,49,Research & Development,1,4,13966,6,Yes,3,3,3,Married,15,2,2,No
+195,32,Sales,2,2,4668,9,No,4,4,2,Divorced,8,0,0,No
+1849,43,Sales,4,2,5675,2,No,4,3,5,Married,7,7,1,No
+1649,40,Research & Development,3,1,2166,7,Yes,1,1,3,Single,4,0,3,Yes
+916,28,Sales,4,2,4908,5,No,4,3,3,Single,4,0,1,No
+823,36,Research & Development,3,2,5228,1,No,2,3,2,Married,9,0,0,No
+874,44,Research & Development,4,1,2818,8,Yes,4,2,2,Married,3,0,2,No
+1659,36,Research & Development,3,1,2013,7,No,2,3,4,Single,4,1,2,No
+1121,28,Research & Development,3,3,7655,3,No,2,2,3,Divorced,9,1,0,No
+494,21,Sales,3,1,2716,12,No,2,3,0,Single,1,0,1,Yes
+1747,30,Human Resources,3,1,2180,8,No,4,2,0,Divorced,4,1,6,Yes
+796,26,Sales,3,2,5326,8,No,1,2,2,Single,4,1,6,Yes
+287,40,Research & Development,5,2,4876,9,No,4,1,5,Married,3,0,9,No
+888,24,Research & Development,1,1,3162,4,No,4,2,2,Married,5,3,0,No
+105,35,Research & Development,3,1,2859,1,No,3,3,3,Single,6,0,1,No
+1885,37,Research & Development,4,2,4284,7,Yes,1,3,2,Married,5,0,5,No
+390,26,Research & Development,2,2,4741,11,Yes,1,3,3,Married,5,3,1,No
+118,46,Sales,2,3,9619,9,No,4,3,3,Single,9,4,1,Yes
+1469,28,Sales,3,2,8463,5,No,1,3,4,Single,5,1,0,No
+1299,29,Research & Development,3,1,3339,7,Yes,3,3,2,Divorced,7,7,3,Yes
+1435,36,Research & Development,4,2,5810,4,No,4,2,2,Single,10,1,1,No
+41,30,Research & Development,2,1,2206,9,No,3,3,5,Single,10,1,1,No
+710,29,Research & Development,4,1,2720,1,No,4,3,5,Divorced,10,2,1,No
+1859,29,Research & Development,1,2,6384,29,No,3,3,3,Divorced,7,1,8,No
+1055,34,Sales,4,1,2220,10,Yes,3,3,2,Married,1,0,1,No
+830,32,Research & Development,3,2,6162,4,No,3,3,3,Married,14,6,1,No
+470,42,Human Resources,1,1,2696,2,Yes,3,3,5,Divorced,3,1,0,No
+1989,30,Research & Development,2,1,3748,1,No,2,2,6,Married,12,1,1,No
+595,48,Sales,5,2,4051,2,No,4,3,2,Married,9,6,2,No
+24,38,Research & Development,3,1,3944,2,Yes,4,3,3,Single,3,1,5,No
+362,32,Research & Development,1,2,2176,2,No,1,3,5,Single,6,0,4,No
+406,35,Sales,3,3,8020,16,No,2,2,3,Married,11,6,0,No
+1683,44,Human Resources,3,1,3195,1,Yes,4,3,2,Divorced,2,2,4,No
+1483,57,Research & Development,2,2,4900,1,No,3,2,2,Married,12,2,0,No
+1755,34,Research & Development,4,1,2932,2,Yes,4,3,3,Married,5,1,0,No
+840,49,Sales,3,3,7654,11,No,4,4,3,Married,9,7,1,Yes
+107,38,Research & Development,3,2,5329,6,Yes,4,3,3,Divorced,13,1,7,No
+253,40,Research & Development,1,5,19033,4,No,3,3,2,Married,20,9,1,No
+1201,53,Research & Development,2,5,18606,7,No,3,3,6,Divorced,7,4,3,No
+495,29,Research & Development,3,1,2201,23,No,4,3,4,Single,3,1,9,No
+1792,44,Research & Development,2,1,2342,1,Yes,2,2,2,Divorced,5,2,1,Yes
+1395,33,Sales,1,2,9998,5,No,4,4,2,Married,5,1,6,No
+36,44,Research & Development,4,3,10248,7,No,4,3,4,Married,22,5,3,No
+1545,33,Research & Development,3,2,4320,25,No,2,3,2,Single,5,0,1,No
+1944,27,Human Resources,3,1,2863,22,No,2,3,2,Married,1,0,1,Yes
+1669,29,Sales,3,2,4187,5,Yes,2,2,3,Divorced,10,0,1,No
+1012,18,Research & Development,2,1,1051,5,No,4,3,2,Single,0,0,1,No
+1293,43,Sales,4,3,10231,4,No,4,4,3,Single,21,15,3,No
+611,29,Research & Development,3,2,4262,19,No,4,4,2,Divorced,3,1,4,No
+966,32,Research & Development,4,2,6725,3,No,1,4,2,Married,8,6,1,No
+2055,50,Sales,3,3,10854,28,Yes,1,3,3,Divorced,3,2,4,Yes
+1331,31,Sales,3,1,2302,1,Yes,2,4,2,Single,3,2,1,Yes
+1822,40,Research & Development,3,2,6513,1,No,4,3,3,Divorced,5,0,4,No
+117,30,Research & Development,3,2,4152,2,No,4,3,3,Married,11,10,1,No
+163,31,Sales,4,2,6172,6,Yes,3,2,3,Married,7,7,4,Yes
+1587,35,Research & Development,4,2,6142,10,Yes,3,3,4,Single,5,0,3,No
+683,34,Research & Development,5,1,2691,1,No,4,2,4,Married,10,8,1,No
+1315,28,Research & Development,3,2,6674,1,No,4,3,6,Married,9,7,0,No
+1449,40,Research & Development,4,2,3975,9,No,3,4,2,Divorced,8,0,3,No
+1602,46,Sales,4,4,17567,1,No,1,1,5,Single,26,0,1,No
+476,26,Sales,3,2,5296,1,No,3,3,3,Married,8,7,1,No
+1754,30,Sales,2,3,7140,15,No,1,3,2,Divorced,7,1,2,No
+1010,35,Research & Development,4,1,3743,14,Yes,2,1,2,Divorced,4,0,1,Yes
+190,32,Research & Development,3,1,4200,9,No,1,4,2,Single,5,0,7,Yes
+1084,30,Research & Development,3,2,9957,20,No,1,2,1,Married,6,0,0,No
+1823,34,Sales,2,2,6799,8,No,3,3,5,Married,10,4,1,No
+620,35,Sales,3,2,4859,1,No,3,3,3,Single,5,0,1,No
+1986,40,Sales,2,2,5677,2,No,2,3,4,Married,11,5,3,No
+1489,34,Sales,4,2,4599,24,Yes,2,4,2,Single,15,10,0,Yes
+1940,38,Research & Development,2,1,4771,9,No,4,4,0,Divorced,5,0,2,No
+1321,30,Research & Development,4,3,11916,17,Yes,1,3,2,Married,9,0,1,No
+580,46,Sales,3,3,9071,10,Yes,4,3,3,Married,3,1,2,No
+296,51,Research & Development,4,3,12490,8,No,2,1,5,Married,10,4,5,No
+784,23,Research & Development,1,1,3505,10,No,3,3,3,Single,2,0,1,No
+254,55,Research & Development,4,5,18722,14,No,2,3,3,Single,24,2,8,No
+1732,46,Sales,3,3,10368,2,Yes,4,2,5,Divorced,10,0,4,No
+194,30,Research & Development,3,1,2632,18,No,3,2,4,Single,5,0,1,No
+1837,58,Research & Development,4,4,15787,15,Yes,3,3,3,Married,2,2,2,No
+1786,51,Research & Development,3,3,13116,3,No,3,3,2,Married,2,2,2,No
+591,42,Research & Development,2,1,2093,5,No,3,3,4,Married,2,2,4,No
+438,31,Sales,3,2,7547,7,No,4,3,3,Divorced,7,1,4,No
+1541,34,Sales,2,1,2308,7,Yes,3,3,4,Married,11,5,0,No
+549,60,Research & Development,3,5,19566,7,No,1,1,5,Married,29,11,5,No
+1411,37,Research & Development,3,1,3629,11,No,3,3,6,Single,3,0,4,No
+1945,35,Sales,4,2,5561,18,No,1,1,2,Married,5,0,0,No
+487,46,Research & Development,4,2,5258,7,No,3,4,2,Married,1,0,2,No
+1702,23,Sales,3,1,2275,7,Yes,4,3,2,Divorced,3,0,1,Yes
+1355,38,Sales,2,2,6893,2,No,1,3,3,Divorced,7,1,3,No
+1019,22,Research & Development,1,1,2451,8,No,1,2,3,Married,4,1,1,No
+1847,36,Research & Development,4,2,6962,2,Yes,2,3,2,Married,1,0,4,No
+1812,39,Sales,3,2,4127,20,No,4,3,6,Divorced,2,2,2,No
