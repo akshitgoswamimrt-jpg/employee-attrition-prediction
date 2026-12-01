@@ -156,9 +156,10 @@ Employee-Attrition-Prediction/
 
 ### Connect With Me
 
-- **GitHub:** akshitgoswamimrt-jpg
-- **LinkedIn:** akshitgoswami-iitm
-- **Kaggle:** goswamiakshit
+- **GitHub:** [akshitgoswamimrt-jpg](https://github.com/akshitgoswamimrt-jpg)
+- **LinkedIn:** [Akshit Goswami](https://www.linkedin.com/in/akshitgoswami-iitm/)
+- **Kaggle:** [goswamiakshit](https://www.kaggle.com/goswamiakshit)
+  
 
 
 
